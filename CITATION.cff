@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and the Zenodo record."
+title: "Inertial drag and flow deflection in rotated and graded porous lattices: data and code"
+type: software
+version: 1.0.0
+date-released: 2026-12-26
+doi: 10.5281/zenodo.25660835
+license: MIT
+authors:
+  - family-names: Jadidi
+    given-names: Mohammad
+    affiliation: University of Bristol
+    orcid: "https://orcid.org/0000-0001-5104-1505"
+keywords:
+  - porous media
+  - triply periodic minimal surfaces
+  - inertial drag
+  - flow deflection
+  - graded porosity
+  - lattice Boltzmann method
+preferred-citation:
+  type: article
+  title: "Inertial drag and flow deflection in rotated and graded porous lattices"
+  authors:
+    - family-names: Jadidi
+      given-names: Mohammad
+      affiliation: University of Bristol
+      orcid: "https://orcid.org/0000-0001-5104-1505"
+  journal: "arXiv preprint arXiv:2612.42999"
+  year: 2026
+  doi: 10.48550/arXiv.2612.42999
+  url: "https://arxiv.org/abs/2612.42999"

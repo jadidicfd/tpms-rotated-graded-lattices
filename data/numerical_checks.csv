@@ -1,0 +1,103 @@
+check,lattice,Re,change_of_f_percent,change_of_deflection_deg
+"Grid, N=64","full range G, phi=45 deg",30,0.6259,-0.02599
+"Grid, N=64","full range P, phi=45 deg",30,0.53,-0.1154
+"Grid, N=64","full range G, phi=45 deg",100,0.9074,-0.08493
+"Grid, N=64","full range P, phi=45 deg",100,1.52,-0.3108
+"Grid, N=64","graded G, phi=0",300,-0.4691,-0.1315
+"Grid, N=64","rotated G, theta=45 deg",300,0.4008,-0.258
+"Grid, N=64","full range G, phi=45 deg",300,2.55,-0.0165
+"Grid, N=64","full range P, phi=45 deg",300,1.366,0.01185
+"Grid, N=64","graded G, phi=0",1000,-4.323,-0.1136
+"Grid, N=64","rotated G, theta=45 deg",1000,-6.633,-0.1694
+"Grid, N=144","rotated G, porosity=0.15, theta=45 deg",10,-1.063,0
+"Grid, N=144","rotated G, porosity=0.15, theta=45 deg",30,-1.387,-8.538e-07
+"Grid, N=144","rotated G, porosity=0.15, theta=45 deg",100,-3.543,-0.04108
+"Grid, N=144","rotated D, porosity=0.15, theta=45 deg",10,-2.024,0
+"Grid, N=144","rotated D, porosity=0.15, theta=45 deg",30,-0.7571,0
+"Grid, N=144","rotated D, porosity=0.15, theta=45 deg",100,14.33,-0.03268
+"Grid, N=144","rotated S, porosity=0.20, theta=45 deg",10,-1.679,-0.0697
+"Grid, N=144","rotated S, porosity=0.20, theta=45 deg",30,-0.6,-0.02986
+"Grid, N=144","rotated S, porosity=0.20, theta=45 deg",100,-2.054,-0.2166
+"Grid, N=144","rotated P, porosity=0.25, theta=45 deg",10,-1.853,0
+"Grid, N=144","rotated P, porosity=0.25, theta=45 deg",30,-0.2529,0
+"Grid, N=144","rotated P, porosity=0.25, theta=45 deg",100,8.198,-2.094
+"Grid, N=144","rotated I, porosity=0.15, theta=45 deg",10,2.983,0
+"Grid, N=144","rotated I, porosity=0.15, theta=45 deg",30,4.396,0
+"Grid, N=144","rotated I, porosity=0.15, theta=45 deg",100,17.56,2.24
+"Grid, N=144","rotated V, porosity=0.40, theta=45 deg",10,-2.392,0
+"Grid, N=144","rotated V, porosity=0.40, theta=45 deg",30,-2.295,0
+"Grid, N=144","rotated V, porosity=0.40, theta=45 deg",100,-2.849,-0.002133
+"Grid, N=144","full range G, phi=0",30,-1.007,-0.0002028
+"Grid, N=144","full range G, phi=0",100,-1.187,0.182
+"Grid, N=144","full range G, phi=0",300,-3.449,0.1963
+"Grid, N=144","full range D, phi=0",30,-0.7076,0
+"Grid, N=144","full range D, phi=0",100,1.834,0
+"Grid, N=144","full range D, phi=0",300,5.974,-0.07625
+"Grid, N=144","full range S, phi=0",30,-0.8134,0
+"Grid, N=144","full range S, phi=0",100,0.6936,0
+"Grid, N=144","full range S, phi=0",300,-0.9565,-0.02711
+"Grid, N=144","full range P, phi=0",30,11.25,1.182
+"Grid, N=144","full range P, phi=0",100,-0.7974,1.164
+"Grid, N=144","full range I, phi=0",30,-0.0581,0
+"Grid, N=144","full range I, phi=0",100,4.411,-0.285
+"Grid, N=144","full range I, phi=0",300,6.292,0.4857
+"Grid, N=144","full range V, phi=0",30,-0.8073,0
+"Grid, N=144","full range V, phi=0",100,-0.6069,0.01965
+"Grid, N=144","full range V, phi=0",300,8.14,0.07311
+"Grid, N=144","rotated D, porosity=0.15, theta=0",100,-2.499,-0.2051
+"Grid, N=144","rotated D, porosity=0.15, theta=30 deg",100,5.916,0.6417
+"Grid, N=144","rotated D, porosity=0.15, [111]",100,9.275,0.03757
+"Grid, N=144","rotated I, porosity=0.15, theta=0",100,-4.144,0.00349
+"Grid, N=144","rotated I, porosity=0.15, theta=30 deg",100,16.76,0.4989
+"Grid, N=144","rotated I, porosity=0.15, [111]",100,8.652,-0.0002673
+"Grid, N=144","rotated P, porosity=0.25, theta=0",100,14.18,0.01643
+"Grid, N=144","graded G, phi=0",300,-0.8002,-0.1064
+"Grid, N=144","rotated G, theta=45 deg",300,-0.5759,-0.371
+"Grid, N=144","graded G, phi=0",1000,-0.2916,0.06589
+"Grid, N=144","rotated G, theta=45 deg",1000,2.132,-0.2117
+"Box, 4x3x3","graded G, phi=0",300,-0.7375,-0.1854
+"Box, 8x2x2","graded G, phi=0",300,0.5072,-0.2221
+"Box, 4x3x3","graded G, phi=0",1000,-0.6809,-0.08384
+"Box, 8x2x2","graded G, phi=0",1000,-0.1336,-0.1218
+"Box, 4x1x1","full range G, phi=0",100,0.1846,0.08377
+"Box, 4x1x1","full range G, phi=0",300,-0.1194,1.038
+"Box, 4x1x1","full range D, phi=0",100,-0.5377,-0.02264
+"Box, 4x1x1","full range D, phi=0",300,-0.9355,0.1016
+"Box, 4x1x1","full range S, phi=0",100,0.0003034,0
+"Box, 4x1x1","full range S, phi=0",300,-0.01369,0.05534
+"Box, 4x1x1","full range P, phi=0",100,-0.0625,0.2217
+"Box, 4x1x1","full range P, phi=0",300,-0.09399,0.5232
+"Box, 4x1x1","full range I, phi=0",100,-0.04847,0.8461
+"Box, 4x1x1","full range I, phi=0",300,-0.4643,-0.07998
+"Box, 4x1x1","full range V, phi=0",100,0.2628,0.009313
+"Box, 4x1x1","full range V, phi=0",300,0.7157,0.06036
+Model constant 0.15,"graded G, phi=0",1000,5.773,-0.0815
+"Lattice rotated, not the force","rotated G, theta=36.9 deg",100,-0.006956,0.06531
+"Grid, N=64","uniform P, theta=0",300,-3.328,-0.03666
+"Grid, N=144","one cell of P, theta=0",30,-0.1395,0
+"Box, 1x1x1","uniform P, theta=0",30,-0.0006772,0
+"Grid, N=144","one cell of P, theta=0",100,-0.1321,0
+"Box, 1x1x1","uniform P, theta=0",100,-0.002729,-2.091e-06
+"Grid, N=144","one cell of P, theta=0",300,0.9201,-0.001527
+"Box, 1x1x1","uniform P, theta=0",300,-54.12,-0.06985
+"Grid, N=144","one cell of P, theta=45 deg",30,-0.2589,0
+"Box, 1x1x1","uniform P, theta=45 deg",30,-0.0001701,0
+"Grid, N=144","one cell of P, theta=45 deg",100,-0.4245,0.03247
+"Box, 1x1x1","uniform P, theta=45 deg",100,-4.661,-0.594
+"Grid, N=144","one cell of P, theta=45 deg",300,-1.771,-0.1826
+"Box, 1x1x1","uniform P, theta=45 deg",300,0.42,0.4652
+"Grid, N=64","uniform I, theta=0",300,-3.454,0.0006601
+"Grid, N=144","one cell of I, theta=0",30,-0.3884,0
+"Box, 1x1x1","uniform I, theta=0",30,5.142e-06,0
+"Grid, N=144","one cell of I, theta=0",100,-0.4136,0
+"Box, 1x1x1","uniform I, theta=0",100,1.25e-08,0
+"Grid, N=144","one cell of I, theta=0",300,-0.5496,-2.714e-07
+"Box, 1x1x1","uniform I, theta=0",300,-42.75,-0.01442
+"Grid, N=144","one cell of I, theta=45 deg",30,-0.3579,0
+"Box, 1x1x1","uniform I, theta=45 deg",30,-5.738e-07,0
+"Grid, N=144","one cell of I, theta=45 deg",100,-0.4957,0
+"Box, 1x1x1","uniform I, theta=45 deg",100,-1.694,-0.05444
+"Grid, N=144","one cell of I, theta=45 deg",300,0.832,-0.3286
+"Box, 1x1x1","uniform I, theta=45 deg",300,-2.312,0.3493
+"Box, 4x4x4","uniform P, theta=0",300,4.479,-0.08601
+"Box, 5x5x5","uniform I, theta=0",300,-0.2794,-0.01508

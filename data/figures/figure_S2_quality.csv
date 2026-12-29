@@ -1,0 +1,66 @@
+panel,Re,n,median,p95,max,n_zero,family,change_pct
+std_error,10,309,0.0,0.0,0.0,309,,
+std_error,16,180,0.0,0.0,0.0,180,,
+std_error,30,269,0.0,0.0,0.0,269,,
+std_error,100,317,0.000164245,0.0022037959999999988,0.00961974,114,,
+std_error,300,305,0.000767622,0.00427658,0.00815706,2,,
+std_error,1000,156,0.000836241,0.0032602825,0.00677963,0,,
+nut_over_nu,10,309,0.0,0.0,0.0,309,,
+nut_over_nu,16,180,0.0,0.0,0.0,180,,
+nut_over_nu,30,269,0.0,0.0,0.0,269,,
+nut_over_nu,100,317,0.0,0.026684139999999974,0.0766441,267,,
+nut_over_nu,300,305,0.0,0.37495780000000006,1.34593,161,,
+nut_over_nu,1000,156,0.113706,0.8060597500000001,1.08961,0,,
+umax_over_cs,10,309,0.116202,0.17011179999999987,0.230842,0,,
+umax_over_cs,16,180,0.0956845,0.18517444999999993,0.227154,0,,
+umax_over_cs,30,269,0.108527,0.18891439999999995,0.269615,0,,
+umax_over_cs,100,317,0.113507,0.195356,0.283497,0,,
+umax_over_cs,300,305,0.118637,0.2193132,0.282656,0,,
+umax_over_cs,1000,156,0.1205365,0.21140625000000002,0.269161,0,,
+"grid, minimum $\varepsilon$",10,,,,,,G,-1.06
+"grid, minimum $\varepsilon$",30,,,,,,G,-1.39
+"grid, minimum $\varepsilon$",100,,,,,,G,-3.54
+"grid, minimum $\varepsilon$",10,,,,,,D,-2.02
+"grid, minimum $\varepsilon$",30,,,,,,D,-0.76
+"grid, minimum $\varepsilon$",100,,,,,,D,14.33
+"grid, minimum $\varepsilon$",10,,,,,,S,-1.68
+"grid, minimum $\varepsilon$",30,,,,,,S,-0.6
+"grid, minimum $\varepsilon$",100,,,,,,S,-2.05
+"grid, minimum $\varepsilon$",10,,,,,,P,-1.85
+"grid, minimum $\varepsilon$",30,,,,,,P,-0.25
+"grid, minimum $\varepsilon$",100,,,,,,P,8.2
+"grid, minimum $\varepsilon$",10,,,,,,I,2.98
+"grid, minimum $\varepsilon$",30,,,,,,I,4.4
+"grid, minimum $\varepsilon$",100,,,,,,I,17.56
+"grid, minimum $\varepsilon$",10,,,,,,V,-2.39
+"grid, minimum $\varepsilon$",30,,,,,,V,-2.29
+"grid, minimum $\varepsilon$",100,,,,,,V,-2.85
+"grid, graded",30,,,,,,G,-1.01
+"grid, graded",100,,,,,,G,-1.19
+"grid, graded",300,,,,,,G,-3.45
+"grid, graded",30,,,,,,D,-0.71
+"grid, graded",100,,,,,,D,1.83
+"grid, graded",300,,,,,,D,5.97
+"grid, graded",30,,,,,,S,-0.81
+"grid, graded",100,,,,,,S,0.69
+"grid, graded",300,,,,,,S,-0.96
+"grid, graded",30,,,,,,P,11.25
+"grid, graded",100,,,,,,P,-0.8
+"grid, graded",30,,,,,,I,-0.06
+"grid, graded",100,,,,,,I,4.41
+"grid, graded",300,,,,,,I,6.29
+"grid, graded",30,,,,,,V,-0.81
+"grid, graded",100,,,,,,V,-0.61
+"grid, graded",300,,,,,,V,8.14
+"box, graded",100,,,,,,G,0.18
+"box, graded",300,,,,,,G,-0.12
+"box, graded",100,,,,,,D,-0.54
+"box, graded",300,,,,,,D,-0.94
+"box, graded",100,,,,,,S,0.0
+"box, graded",300,,,,,,S,-0.01
+"box, graded",100,,,,,,P,-0.06
+"box, graded",300,,,,,,P,-0.09
+"box, graded",100,,,,,,I,-0.05
+"box, graded",300,,,,,,I,-0.46
+"box, graded",100,,,,,,V,0.26
+"box, graded",300,,,,,,V,0.72

@@ -1,0 +1,7 @@
+family,T_transverse_48,ddelta_per_Re_stokes_32_mdeg,ddelta_per_Re_stokes_48_mdeg,ddelta_per_Re_simulation_Re1_mdeg,ddelta_per_Re_simulation_Re2_mdeg
+G,0.03017,2.473,3.919,4.201,6.346
+D,-0.04645,-2.027,-2.248,-2.082,-1.952
+S,-0.01606,0.9131,-0.3018,0.0369,-0.1327
+P,-0.1438,-28.59,-30.4,-27.42,-20.85
+I,-0.183,-18.31,-13.7,-14.27,-13.4
+V,-0.8119,-73,-54.85,-67.57,-64.7

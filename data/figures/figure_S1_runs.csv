@@ -1,0 +1,145 @@
+panel,category,family,runs
+group,"rotated, weak inertia",G,186
+group,rotated lattice,G,81
+group,sinusoidal gradient,G,59
+group,sawtooth gradient,G,64
+group,gradient period,G,27
+group,other lattices,G,40
+group,uniform reference,G,15
+group,numerical checks,G,34
+group,"rotated, weak inertia",D,186
+group,rotated lattice,D,81
+group,sinusoidal gradient,D,29
+group,sawtooth gradient,D,58
+group,gradient period,D,27
+group,other lattices,D,0
+group,uniform reference,D,5
+group,numerical checks,D,9
+group,"rotated, weak inertia",S,190
+group,rotated lattice,S,86
+group,sinusoidal gradient,S,29
+group,sawtooth gradient,S,58
+group,gradient period,S,27
+group,other lattices,S,0
+group,uniform reference,S,5
+group,numerical checks,S,8
+group,"rotated, weak inertia",P,186
+group,rotated lattice,P,81
+group,sinusoidal gradient,P,59
+group,sawtooth gradient,P,64
+group,gradient period,P,26
+group,other lattices,P,40
+group,uniform reference,P,23
+group,numerical checks,P,12
+group,"rotated, weak inertia",I,186
+group,rotated lattice,I,81
+group,sinusoidal gradient,I,59
+group,sawtooth gradient,I,58
+group,gradient period,I,27
+group,other lattices,I,5
+group,uniform reference,I,31
+group,numerical checks,I,9
+group,"rotated, weak inertia",V,126
+group,rotated lattice,V,61
+group,sinusoidal gradient,V,29
+group,sawtooth gradient,V,58
+group,gradient period,V,27
+group,other lattices,V,0
+group,uniform reference,V,5
+group,numerical checks,V,7
+Re,1,G,39
+Re,2,G,41
+Re,4,G,41
+Re,"7, 8",G,41
+Re,10,G,65
+Re,16,G,32
+Re,30,G,59
+Re,100,G,69
+Re,300,G,73
+Re,1000,G,46
+Re,1,D,39
+Re,2,D,41
+Re,4,D,41
+Re,"7, 8",D,41
+Re,10,D,46
+Re,16,D,32
+Re,30,D,39
+Re,100,D,50
+Re,300,D,45
+Re,1000,D,21
+Re,1,S,40
+Re,2,S,42
+Re,4,S,42
+Re,"7, 8",S,42
+Re,10,S,47
+Re,16,S,32
+Re,30,S,40
+Re,100,S,49
+Re,300,S,47
+Re,1000,S,22
+Re,1,P,39
+Re,2,P,41
+Re,4,P,41
+Re,"7, 8",P,41
+Re,10,P,67
+Re,16,P,32
+Re,30,P,61
+Re,100,P,69
+Re,300,P,63
+Re,1000,P,37
+Re,1,I,39
+Re,2,I,41
+Re,4,I,41
+Re,"7, 8",I,41
+Re,10,I,59
+Re,16,I,32
+Re,30,I,52
+Re,100,I,63
+Re,300,I,58
+Re,1000,I,30
+Re,1,V,27
+Re,2,V,29
+Re,4,V,29
+Re,"7, 8",V,29
+Re,10,V,42
+Re,16,V,20
+Re,30,V,35
+Re,100,V,43
+Re,300,V,42
+Re,1000,V,17
+network,G,G,506
+network,D,G,0
+network,S,G,0
+network,P,G,0
+network,I-WP,G,0
+network,V,G,0
+network,G,D,0
+network,D,D,395
+network,S,D,0
+network,P,D,0
+network,I-WP,D,0
+network,V,D,0
+network,G,S,0
+network,D,S,0
+network,S,S,403
+network,P,S,0
+network,I-WP,S,0
+network,V,S,0
+network,G,P,0
+network,D,P,0
+network,S,P,0
+network,P,P,491
+network,I-WP,P,0
+network,V,P,0
+network,G,I,0
+network,D,I,0
+network,S,I,0
+network,P,I,0
+network,I-WP,I,456
+network,V,I,0
+network,G,V,0
+network,D,V,0
+network,S,V,0
+network,P,V,0
+network,I-WP,V,0
+network,V,V,313

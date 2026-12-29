@@ -1,0 +1,3 @@
+The files in the folders data, model and docs are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+Copyright (c) 2026 Mohammad Jadidi
+Licence text: https://creativecommons.org/licenses/by/4.0/legalcode

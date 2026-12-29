@@ -1,0 +1,13 @@
+family,gradient_sign,Re,f,k_over_U2
+G,positive,300.6,4.8796,0.454
+G,negative,300.3,4.9853,0.508
+D,positive,293.8,5.3993,0.5109
+D,negative,300.4,5.2939,0.5394
+S,positive,301.6,10.9395,0.0348
+S,negative,299.4,11.1693,0.018
+P,positive,298.6,2.9999,0.2983
+P,negative,299.8,3.145,0.2976
+I,positive,296.8,2.8595,0.1358
+I,negative,292.6,2.7583,0.1319
+V,positive,299.8,17.4362,0.4254
+V,negative,300.2,17.6735,0.4891

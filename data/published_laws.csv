@@ -1,0 +1,2106 @@
+law,family,group,porosity,Re,lattice,gradient,error,unit
+"Carman 1937, K",G,tortuous,0.15,,,,17.509,per cent
+"Carman 1937, K",G,tortuous,0.25,,,,14.679,per cent
+"Carman 1937, K",G,tortuous,0.35,,,,14.286,per cent
+"Gajetti 2025, K",G,tortuous,0.35,,,,-1.768,per cent
+"Carman 1937, K",G,tortuous,0.4,,,,14.416,per cent
+"Gajetti 2025, K",G,tortuous,0.4,,,,0.806,per cent
+"Carman 1937, K",G,tortuous,0.45,,,,15.34,per cent
+"Gajetti 2025, K",G,tortuous,0.45,,,,2.249,per cent
+"Carman 1937, K",G,tortuous,0.5,,,,18.483,per cent
+"Gajetti 2025, K",G,tortuous,0.5,,,,2.459,per cent
+"Carman 1937, K",G,tortuous,0.55,,,,21.507,per cent
+"Gajetti 2025, K",G,tortuous,0.55,,,,1.833,per cent
+"Carman 1937, K",G,tortuous,0.6,,,,25.628,per cent
+"Gajetti 2025, K",G,tortuous,0.6,,,,0.0,per cent
+"Carman 1937, K",G,tortuous,0.65,,,,29.032,per cent
+"Carman 1937, K",G,tortuous,0.7,,,,34.953,per cent
+"Carman 1937, K",G,tortuous,0.75,,,,42.653,per cent
+"Carman 1937, K",G,tortuous,0.85,,,,73.611,per cent
+"Carman 1937, K",G,tortuous,0.9,,,,111.416,per cent
+"Carman 1937, K",G,tortuous,0.95,,,,206.748,per cent
+"Carman 1937, K",D,tortuous,0.15,,,,107.039,per cent
+"Carman 1937, K",D,tortuous,0.25,,,,34.953,per cent
+"Carman 1937, K",D,tortuous,0.35,,,,25.628,per cent
+"Gajetti 2025, K",D,tortuous,0.35,,,,-0.498,per cent
+"Carman 1937, K",D,tortuous,0.4,,,,20.773,per cent
+"Gajetti 2025, K",D,tortuous,0.4,,,,1.729,per cent
+"Carman 1937, K",D,tortuous,0.45,,,,22.399,per cent
+"Gajetti 2025, K",D,tortuous,0.45,,,,3.306,per cent
+"Carman 1937, K",D,tortuous,0.55,,,,26.103,per cent
+"Gajetti 2025, K",D,tortuous,0.55,,,,3.306,per cent
+"Carman 1937, K",D,tortuous,0.6,,,,25.945,per cent
+"Gajetti 2025, K",D,tortuous,0.6,,,,1.729,per cent
+"Carman 1937, K",D,tortuous,0.65,,,,31.234,per cent
+"Carman 1937, K",D,tortuous,0.75,,,,47.059,per cent
+"Carman 1937, K",D,tortuous,0.85,,,,80.505,per cent
+"Carman 1937, K",D,tortuous,0.9,,,,125.225,per cent
+"Carman 1937, K",S,tortuous,0.2,,,,105.761,per cent
+"Carman 1937, K",S,tortuous,0.3,,,,34.409,per cent
+"Carman 1937, K",S,tortuous,0.4,,,,21.655,per cent
+"Carman 1937, K",S,tortuous,0.45,,,,19.474,per cent
+"Carman 1937, K",S,tortuous,0.5,,,,19.617,per cent
+"Carman 1937, K",S,tortuous,0.6,,,,20.773,per cent
+"Carman 1937, K",S,tortuous,0.65,,,,25.786,per cent
+"Carman 1937, K",S,tortuous,0.7,,,,29.87,per cent
+"Carman 1937, K",S,tortuous,0.8,,,,52.439,per cent
+"Carman 1937, K",S,tortuous,0.85,,,,77.305,per cent
+"Carman 1937, K",P,pore-throat,0.25,,,,669.231,per cent
+"Carman 1937, K",P,pore-throat,0.3,,,,198.507,per cent
+"Carman 1937, K",P,pore-throat,0.35,,,,104.918,per cent
+"Carman 1937, K",P,pore-throat,0.45,,,,51.057,per cent
+"Carman 1937, K",P,pore-throat,0.5,,,,42.857,per cent
+"Carman 1937, K",P,pore-throat,0.55,,,,37.741,per cent
+"Carman 1937, K",P,pore-throat,0.6,,,,36.054,per cent
+"Carman 1937, K",P,pore-throat,0.65,,,,36.986,per cent
+"Carman 1937, K",P,pore-throat,0.7,,,,42.248,per cent
+"Carman 1937, K",P,pore-throat,0.75,,,,50.376,per cent
+"Carman 1937, K",I,pore-throat,0.15,,,,171.003,per cent
+"Carman 1937, K",I,pore-throat,0.2,,,,69.492,per cent
+"Carman 1937, K",I,pore-throat,0.25,,,,38.889,per cent
+"Carman 1937, K",I,pore-throat,0.3,,,,25.313,per cent
+"Carman 1937, K",I,pore-throat,0.35,,,,20.773,per cent
+"Carman 1937, K",I,pore-throat,0.4,,,,19.048,per cent
+"Carman 1937, K",I,pore-throat,0.45,,,,19.048,per cent
+"Carman 1937, K",I,pore-throat,0.5,,,,18.624,per cent
+"Carman 1937, K",I,pore-throat,0.55,,,,21.065,per cent
+"Carman 1937, K",I,pore-throat,0.6,,,,23.762,per cent
+"Carman 1937, K",I,pore-throat,0.65,,,,28.205,per cent
+"Carman 1937, K",I,pore-throat,0.7,,,,33.333,per cent
+"Carman 1937, K",I,pore-throat,0.75,,,,43.266,per cent
+"Carman 1937, K",I,pore-throat,0.85,,,,77.936,per cent
+"Carman 1937, K",I,pore-throat,0.9,,,,118.341,per cent
+"Carman 1937, K",V,pore-throat,0.4,,,,1011.111,per cent
+"Carman 1937, K",V,pore-throat,0.45,,,,418.135,per cent
+"Carman 1937, K",V,pore-throat,0.5,,,,236.7,per cent
+"Carman 1937, K",V,pore-throat,0.55,,,,153.165,per cent
+"Carman 1937, K",V,pore-throat,0.575,,,,132.019,per cent
+"Carman 1937, K",V,pore-throat,0.6,,,,114.592,per cent
+"Carman 1937, K",V,pore-throat,0.65,,,,107.469,per cent
+"Gajetti 2025, F",G,tortuous,0.4,,,,-16.667,per cent
+"Gajetti 2025, F",G,tortuous,0.45,,,,-13.793,per cent
+"Gajetti 2025, F",G,tortuous,0.5,,,,-0.695,per cent
+"Gajetti 2025, F",G,tortuous,0.6,,,,-0.596,per cent
+"Gajetti 2025, F",D,tortuous,0.4,,,,4.603,per cent
+"Gajetti 2025, F",D,tortuous,0.45,,,,9.17,per cent
+"Gajetti 2025, F",D,tortuous,0.6,,,,-13.941,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,10.0,rot_D_111,,4.613,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,10.0,rot_D_111,,-5.22,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,30.0,rot_D_111,,-4.051,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,30.0,rot_D_111,,-19.196,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,100.0,rot_D_111,,-5.722,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,100.0,rot_D_111,,-28.194,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,300.0,rot_D_111,,-7.588,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,300.0,rot_D_111,,-38.654,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,1000.0,rot_D_111,,-2.033,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,1000.0,rot_D_111,,-36.563,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,10.0,rot_D_e15_111,,-10.278,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,10.0,rot_D_e15_111,,-13.904,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,30.0,rot_D_e15_111,,-35.641,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,30.0,rot_D_e15_111,,-30.244,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,100.0,rot_D_e15_111,,-56.567,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,100.0,rot_D_e15_111,,-39.961,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,300.0,rot_D_e15_111,,-68.628,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,300.0,rot_D_e15_111,,-58.002,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,10.0,rot_D_e15_t00,,4.211,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,30.0,rot_D_e15_t00,,-7.593,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,100.0,rot_D_e15_t00,,-27.652,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,300.0,rot_D_e15_t00,,-25.301,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,10.0,rot_D_e15_t30,,-4.187,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,10.0,rot_D_e15_t30,,-8.059,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,30.0,rot_D_e15_t30,,-20.364,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,30.0,rot_D_e15_t30,,-13.686,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,100.0,rot_D_e15_t30,,-37.382,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,100.0,rot_D_e15_t30,,-13.436,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,300.0,rot_D_e15_t30,,-34.377,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,300.0,rot_D_e15_t30,,-12.157,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,10.0,rot_D_e15_t45,,-7.715,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,10.0,rot_D_e15_t45,,-11.444,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,30.0,rot_D_e15_t45,,-25.688,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,30.0,rot_D_e15_t45,,-19.456,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,100.0,rot_D_e15_t45,,-39.826,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,100.0,rot_D_e15_t45,,-16.821,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,300.0,rot_D_e15_t45,,-37.473,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,300.0,rot_D_e15_t45,,-16.295,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,10.0,rot_D_e40_111,,3.573,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,10.0,rot_D_e40_111,,-6.226,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,30.0,rot_D_e40_111,,-9.584,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,30.0,rot_D_e40_111,,-25.13,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,100.0,rot_D_e40_111,,-21.37,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,100.0,rot_D_e40_111,,-43.713,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,300.0,rot_D_e40_111,,-23.842,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,300.0,rot_D_e40_111,,-46.564,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,1000.0,rot_D_e40_111,,-13.022,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,1000.0,rot_D_e40_111,,-26.238,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,10.0,rot_D_e40_t00,,10.449,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,30.0,rot_D_e40_t00,,20.764,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,100.0,rot_D_e40_t00,,39.695,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,300.0,rot_D_e40_t00,,42.728,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,1000.0,rot_D_e40_t00,,17.931,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,10.0,rot_D_e40_t30,,6.856,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,10.0,rot_D_e40_t30,,-3.253,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,30.0,rot_D_e40_t30,,8.483,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,30.0,rot_D_e40_t30,,-10.169,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,100.0,rot_D_e40_t30,,27.91,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,100.0,rot_D_e40_t30,,-8.436,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,300.0,rot_D_e40_t30,,33.714,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,300.0,rot_D_e40_t30,,-6.231,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,1000.0,rot_D_e40_t30,,20.509,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,1000.0,rot_D_e40_t30,,2.202,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,10.0,rot_D_e40_t45,,5.57,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,10.0,rot_D_e40_t45,,-4.417,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,30.0,rot_D_e40_t45,,6.217,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,30.0,rot_D_e40_t45,,-12.046,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,100.0,rot_D_e40_t45,,18.009,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,100.0,rot_D_e40_t45,,-15.524,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,300.0,rot_D_e40_t45,,28.001,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,300.0,rot_D_e40_t45,,-10.187,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,1000.0,rot_D_e40_t45,,13.026,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,1000.0,rot_D_e40_t45,,-4.16,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,10.0,rot_D_e90_111,,10.966,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,10.0,rot_D_e90_111,,-1.11,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,30.0,rot_D_e90_111,,16.351,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,30.0,rot_D_e90_111,,-2.269,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,100.0,rot_D_e90_111,,42.099,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,100.0,rot_D_e90_111,,-2.102,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,300.0,rot_D_e90_111,,89.516,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,300.0,rot_D_e90_111,,-1.832,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,1000.0,rot_D_e90_111,,123.625,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,1000.0,rot_D_e90_111,,-10.399,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,10.0,rot_D_e90_t00,,12.212,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,30.0,rot_D_e90_t00,,19.052,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,100.0,rot_D_e90_t00,,45.15,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,300.0,rot_D_e90_t00,,92.309,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,1000.0,rot_D_e90_t00,,149.664,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,10.0,rot_D_e90_t30,,12.542,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,10.0,rot_D_e90_t30,,0.294,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,30.0,rot_D_e90_t30,,26.702,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,30.0,rot_D_e90_t30,,6.425,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,100.0,rot_D_e90_t30,,54.16,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,100.0,rot_D_e90_t30,,6.207,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,300.0,rot_D_e90_t30,,91.33,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,300.0,rot_D_e90_t30,,-0.944,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,1000.0,rot_D_e90_t30,,144.553,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,1000.0,rot_D_e90_t30,,-1.901,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,10.0,rot_D_e90_t45,,12.733,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,10.0,rot_D_e90_t45,,0.464,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,30.0,rot_D_e90_t45,,33.23,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,30.0,rot_D_e90_t45,,11.909,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,100.0,rot_D_e90_t45,,94.566,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,100.0,rot_D_e90_t45,,33.862,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,300.0,rot_D_e90_t45,,83.029,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,300.0,rot_D_e90_t45,,-5.517,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,1000.0,rot_D_e90_t45,,126.033,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,1000.0,rot_D_e90_t45,,-9.574,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,10.0,rot_D_t00,,10.375,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,30.0,rot_D_t00,,18.743,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,100.0,rot_D_t00,,30.803,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,300.0,rot_D_t00,,50.69,per cent
+"Ergun 1952, drag along the axis",D,tortuous,,1000.0,rot_D_t00,,54.426,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,10.0,rot_D_t15,,9.576,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,10.0,rot_D_t15,,-0.724,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,30.0,rot_D_t15,,15.761,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,30.0,rot_D_t15,,-2.511,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,100.0,rot_D_t15,,37.483,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,100.0,rot_D_t15,,4.712,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,300.0,rot_D_t15,,46.647,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,300.0,rot_D_t15,,-2.699,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,1000.0,rot_D_t15,,48.504,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,1000.0,rot_D_t15,,-3.812,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,10.0,rot_D_t30,,8.022,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,10.0,rot_D_t30,,-2.132,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,30.0,rot_D_t30,,13.529,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,30.0,rot_D_t30,,-4.391,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,100.0,rot_D_t30,,29.718,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,100.0,rot_D_t30,,-1.203,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,300.0,rot_D_t30,,20.209,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,300.0,rot_D_t30,,-20.138,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,1000.0,rot_D_t30,,20.534,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,1000.0,rot_D_t30,,-21.889,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,10.0,rot_D_t45,,7.284,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,10.0,rot_D_t45,,-2.801,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,30.0,rot_D_t45,,16.036,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,30.0,rot_D_t45,,-2.28,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,100.0,rot_D_t45,,55.358,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,100.0,rot_D_t45,,18.326,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,300.0,rot_D_t45,,37.556,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,300.0,rot_D_t45,,-9.144,per cent
+"Ergun 1952, drag in all other directions",D,tortuous,,1000.0,rot_D_t45,,24.444,per cent
+"Darcy-Forchheimer with constant tensor, drag",D,tortuous,,1000.0,rot_D_t45,,-19.419,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,10.0,rot_G_111,,9.53,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,10.0,rot_G_111,,2.499,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,30.0,rot_G_111,,24.986,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,30.0,rot_G_111,,13.362,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,100.0,rot_G_111,,51.758,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,100.0,rot_G_111,,14.685,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,300.0,rot_G_111,,81.157,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,300.0,rot_G_111,,31.386,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,1000.0,rot_G_111,,61.728,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,1000.0,rot_G_111,,10.47,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,10.0,rot_G_e15_111,,7.391,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,10.0,rot_G_e15_111,,-4.277,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,30.0,rot_G_e15_111,,-5.162,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,30.0,rot_G_e15_111,,-10.208,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,100.0,rot_G_e15_111,,0.344,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,100.0,rot_G_e15_111,,-18.894,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,300.0,rot_G_e15_111,,-5.344,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,300.0,rot_G_e15_111,,-14.082,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,10.0,rot_G_e15_t00,,12.189,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,30.0,rot_G_e15_t00,,5.62,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,100.0,rot_G_e15_t00,,23.709,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,300.0,rot_G_e15_t00,,10.203,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,10.0,rot_G_e15_t30,,8.88,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,10.0,rot_G_e15_t30,,-2.949,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,30.0,rot_G_e15_t30,,-2.876,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,30.0,rot_G_e15_t30,,-8.044,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,100.0,rot_G_e15_t30,,-12.032,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,100.0,rot_G_e15_t30,,-28.878,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,300.0,rot_G_e15_t30,,-13.391,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,300.0,rot_G_e15_t30,,-21.395,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,10.0,rot_G_e15_t45,,8.113,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,10.0,rot_G_e15_t45,,-3.633,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,30.0,rot_G_e15_t45,,-2.291,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,30.0,rot_G_e15_t45,,-7.49,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,100.0,rot_G_e15_t45,,-8.117,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,100.0,rot_G_e15_t45,,-25.72,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,300.0,rot_G_e15_t45,,-12.506,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,300.0,rot_G_e15_t45,,-20.591,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,10.0,rot_G_e40_111,,6.7,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,10.0,rot_G_e40_111,,-1.145,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,30.0,rot_G_e40_111,,13.139,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,30.0,rot_G_e40_111,,13.073,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,100.0,rot_G_e40_111,,45.507,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,100.0,rot_G_e40_111,,46.839,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,300.0,rot_G_e40_111,,58.249,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,300.0,rot_G_e40_111,,58.638,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,1000.0,rot_G_e40_111,,29.209,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,1000.0,rot_G_e40_111,,22.746,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,10.0,rot_G_e40_t00,,7.936,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,30.0,rot_G_e40_t00,,0.058,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,100.0,rot_G_e40_t00,,-0.853,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,300.0,rot_G_e40_t00,,-0.263,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,1000.0,rot_G_e40_t00,,5.398,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,10.0,rot_G_e40_t30,,6.558,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,10.0,rot_G_e40_t30,,-1.276,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,30.0,rot_G_e40_t30,,-2.391,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,30.0,rot_G_e40_t30,,-2.447,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,100.0,rot_G_e40_t30,,-10.806,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,100.0,rot_G_e40_t30,,-10.078,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,300.0,rot_G_e40_t30,,-14.772,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,300.0,rot_G_e40_t30,,-14.547,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,1000.0,rot_G_e40_t30,,-10.675,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,1000.0,rot_G_e40_t30,,-15.224,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,10.0,rot_G_e40_t45,,6.251,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,10.0,rot_G_e40_t45,,-1.56,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,30.0,rot_G_e40_t45,,1.468,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,30.0,rot_G_e40_t45,,1.41,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,100.0,rot_G_e40_t45,,-8.787,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,100.0,rot_G_e40_t45,,-8.004,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,300.0,rot_G_e40_t45,,-8.409,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,300.0,rot_G_e40_t45,,-8.175,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,1000.0,rot_G_e40_t45,,-13.657,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,1000.0,rot_G_e40_t45,,-18.078,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,10.0,rot_G_e95_111,,18.408,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,10.0,rot_G_e95_111,,1.798,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,30.0,rot_G_e95_111,,49.745,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,30.0,rot_G_e95_111,,5.408,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,100.0,rot_G_e95_111,,123.964,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,100.0,rot_G_e95_111,,0.58,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,300.0,rot_G_e95_111,,205.707,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,300.0,rot_G_e95_111,,22.206,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,1000.0,rot_G_e95_111,,257.693,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,1000.0,rot_G_e95_111,,0.791,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,10.0,rot_G_e95_t00,,16.317,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,30.0,rot_G_e95_t00,,42.063,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,100.0,rot_G_e95_t00,,125.739,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,300.0,rot_G_e95_t00,,148.803,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,1000.0,rot_G_e95_t00,,257.281,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,10.0,rot_G_e95_t30,,15.563,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,10.0,rot_G_e95_t30,,-0.648,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,30.0,rot_G_e95_t30,,27.58,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,30.0,rot_G_e95_t30,,-10.195,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,100.0,rot_G_e95_t30,,61.912,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,100.0,rot_G_e95_t30,,-28.273,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,300.0,rot_G_e95_t30,,115.356,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,300.0,rot_G_e95_t30,,-13.671,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,1000.0,rot_G_e95_t30,,191.847,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,1000.0,rot_G_e95_t30,,-17.876,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,10.0,rot_G_e95_t45,,15.529,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,10.0,rot_G_e95_t45,,-0.678,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,30.0,rot_G_e95_t45,,27.76,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,30.0,rot_G_e95_t45,,-10.068,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,100.0,rot_G_e95_t45,,70.264,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,100.0,rot_G_e95_t45,,-24.575,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,300.0,rot_G_e95_t45,,124.608,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,300.0,rot_G_e95_t45,,-9.294,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,1000.0,rot_G_e95_t45,,196.528,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,1000.0,rot_G_e95_t45,,-16.52,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,10.0,rot_G_t00,,6.859,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,30.0,rot_G_t00,,10.254,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,100.0,rot_G_t00,,32.188,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,300.0,rot_G_t00,,37.854,per cent
+"Ergun 1952, drag along the axis",G,tortuous,,1000.0,rot_G_t00,,46.758,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,10.0,rot_G_t15,,6.722,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,10.0,rot_G_t15,,-0.129,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,30.0,rot_G_t15,,4.521,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,30.0,rot_G_t15,,-5.199,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,100.0,rot_G_t15,,18.523,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,100.0,rot_G_t15,,-10.402,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,300.0,rot_G_t15,,28.917,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,300.0,rot_G_t15,,-6.486,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,1000.0,rot_G_t15,,33.018,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,1000.0,rot_G_t15,,-9.005,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,10.0,rot_G_t30,,6.89,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,10.0,rot_G_t30,,0.029,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,30.0,rot_G_t30,,1.723,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,30.0,rot_G_t30,,-7.738,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,100.0,rot_G_t30,,4.936,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,100.0,rot_G_t30,,-20.673,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,300.0,rot_G_t30,,14.294,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,300.0,rot_G_t30,,-17.087,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,1000.0,rot_G_t30,,15.697,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,1000.0,rot_G_t30,,-20.97,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,10.0,rot_G_t45,,7.211,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,10.0,rot_G_t45,,0.329,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,30.0,rot_G_t45,,5.632,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,30.0,rot_G_t45,,-4.192,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,100.0,rot_G_t45,,11.645,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,100.0,rot_G_t45,,-15.581,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,300.0,rot_G_t45,,16.464,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,300.0,rot_G_t45,,-15.517,per cent
+"Ergun 1952, drag in all other directions",G,tortuous,,1000.0,rot_G_t45,,18.291,per cent
+"Darcy-Forchheimer with constant tensor, drag",G,tortuous,,1000.0,rot_G_t45,,-19.204,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,10.0,rot_I_111,,5.87,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,10.0,rot_I_111,,-6.98,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,30.0,rot_I_111,,-0.769,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,30.0,rot_I_111,,-28.319,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,100.0,rot_I_111,,8.343,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,100.0,rot_I_111,,-52.624,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,300.0,rot_I_111,,32.472,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,300.0,rot_I_111,,-50.392,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,1000.0,rot_I_111,,22.943,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,1000.0,rot_I_111,,-46.155,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,10.0,rot_I_e15_111,,-4.286,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,10.0,rot_I_e15_111,,12.507,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,30.0,rot_I_e15_111,,-27.334,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,30.0,rot_I_e15_111,,-14.377,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,100.0,rot_I_e15_111,,-45.53,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,100.0,rot_I_e15_111,,-1.461,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,300.0,rot_I_e15_111,,-44.226,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,300.0,rot_I_e15_111,,50.762,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,10.0,rot_I_e15_t00,,-14.926,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,30.0,rot_I_e15_t00,,-15.132,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,100.0,rot_I_e15_t00,,-45.003,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,300.0,rot_I_e15_t00,,-63.003,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,10.0,rot_I_e15_t30,,-10.41,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,10.0,rot_I_e15_t30,,5.308,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,30.0,rot_I_e15_t30,,-24.604,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,30.0,rot_I_e15_t30,,-11.161,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,100.0,rot_I_e15_t30,,-49.915,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,100.0,rot_I_e15_t30,,-11.605,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,300.0,rot_I_e15_t30,,-66.038,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,300.0,rot_I_e15_t30,,-8.186,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,10.0,rot_I_e15_t45,,-9.042,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,10.0,rot_I_e15_t45,,6.917,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,30.0,rot_I_e15_t45,,-25.693,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,30.0,rot_I_e15_t45,,-12.444,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,100.0,rot_I_e15_t45,,-49.516,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,100.0,rot_I_e15_t45,,-8.226,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,300.0,rot_I_e15_t45,,-64.122,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,300.0,rot_I_e15_t45,,-3.006,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,10.0,rot_I_e40_111,,8.236,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,10.0,rot_I_e40_111,,-2.453,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,30.0,rot_I_e40_111,,3.603,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,30.0,rot_I_e40_111,,-21.492,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,100.0,rot_I_e40_111,,16.423,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,100.0,rot_I_e40_111,,-45.453,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,300.0,rot_I_e40_111,,31.839,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,1000.0,rot_I_e40_111,,51.762,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,1000.0,rot_I_e40_111,,-25.968,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,10.0,rot_I_e40_t00,,10.958,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,30.0,rot_I_e40_t00,,31.965,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,100.0,rot_I_e40_t00,,112.561,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,1000.0,rot_I_e40_t00,,104.924,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,10.0,rot_I_e40_t30,,9.031,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,10.0,rot_I_e40_t30,,-1.736,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,30.0,rot_I_e40_t30,,7.927,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,30.0,rot_I_e40_t30,,-18.215,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,100.0,rot_I_e40_t30,,-2.32,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,100.0,rot_I_e40_t30,,-54.046,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,300.0,rot_I_e40_t30,,-6.064,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,1000.0,rot_I_e40_t30,,-8.674,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,1000.0,rot_I_e40_t30,,-55.432,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,10.0,rot_I_e40_t45,,8.776,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,10.0,rot_I_e40_t45,,-1.966,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,30.0,rot_I_e40_t45,,4.382,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,30.0,rot_I_e40_t45,,-20.901,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,100.0,rot_I_e40_t45,,-14.376,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,100.0,rot_I_e40_t45,,-59.731,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,300.0,rot_I_e40_t45,,-18.184,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,1000.0,rot_I_e40_t45,,-12.894,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,1000.0,rot_I_e40_t45,,-57.498,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,10.0,rot_I_e90_111,,8.956,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,10.0,rot_I_e90_111,,-7.418,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,30.0,rot_I_e90_111,,17.275,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,30.0,rot_I_e90_111,,-20.576,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,100.0,rot_I_e90_111,,58.738,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,100.0,rot_I_e90_111,,-36.015,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,300.0,rot_I_e90_111,,73.261,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,300.0,rot_I_e90_111,,-45.58,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,1000.0,rot_I_e90_111,,105.912,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,1000.0,rot_I_e90_111,,-38.973,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,10.0,rot_I_e90_t00,,17.686,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,30.0,rot_I_e90_t00,,47.657,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,100.0,rot_I_e90_t00,,148.28,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,300.0,rot_I_e90_t00,,217.878,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,1000.0,rot_I_e90_t00,,237.203,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,10.0,rot_I_e90_t30,,11.988,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,10.0,rot_I_e90_t30,,-4.842,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,30.0,rot_I_e90_t30,,15.433,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,30.0,rot_I_e90_t30,,-21.823,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,100.0,rot_I_e90_t30,,25.66,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,100.0,rot_I_e90_t30,,-49.386,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,300.0,rot_I_e90_t30,,51.269,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,300.0,rot_I_e90_t30,,-52.407,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,1000.0,rot_I_e90_t30,,91.601,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,1000.0,rot_I_e90_t30,,-43.184,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,10.0,rot_I_e90_t45,,9.997,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,10.0,rot_I_e90_t45,,-6.533,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,30.0,rot_I_e90_t45,,9.872,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,30.0,rot_I_e90_t45,,-25.59,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,100.0,rot_I_e90_t45,,22.81,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,100.0,rot_I_e90_t45,,-50.533,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,300.0,rot_I_e90_t45,,45.34,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,300.0,rot_I_e90_t45,,-54.384,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,1000.0,rot_I_e90_t45,,85.592,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,1000.0,rot_I_e90_t45,,-44.988,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,10.0,rot_I_t00,,13.815,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,30.0,rot_I_t00,,38.433,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,100.0,rot_I_t00,,127.416,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,300.0,rot_I_t00,,167.994,per cent
+"Ergun 1952, drag along the axis",I,pore-throat,,1000.0,rot_I_t00,,128.566,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,10.0,rot_I_t15,,12.239,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,10.0,rot_I_t15,,-1.385,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,30.0,rot_I_t15,,26.15,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,30.0,rot_I_t15,,-8.873,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,100.0,rot_I_t15,,28.357,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,100.0,rot_I_t15,,-43.558,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,300.0,rot_I_t15,,39.04,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,300.0,rot_I_t15,,-47.678,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,1000.0,rot_I_t15,,39.68,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,1000.0,rot_I_t15,,-38.829,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,10.0,rot_I_t30,,9.138,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,10.0,rot_I_t30,,-4.109,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,30.0,rot_I_t30,,4.739,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,30.0,rot_I_t30,,-24.339,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,100.0,rot_I_t30,,-13.386,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,100.0,rot_I_t30,,-61.898,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,300.0,rot_I_t30,,-12.345,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,300.0,rot_I_t30,,-67.016,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,1000.0,rot_I_t30,,-8.928,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,1000.0,rot_I_t30,,-60.123,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,10.0,rot_I_t45,,7.639,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,10.0,rot_I_t45,,-5.426,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,30.0,rot_I_t45,,-2.46,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,30.0,rot_I_t45,,-29.54,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,100.0,rot_I_t45,,-21.939,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,100.0,rot_I_t45,,-65.663,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,300.0,rot_I_t45,,-21.386,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,300.0,rot_I_t45,,-70.419,per cent
+"Ergun 1952, drag in all other directions",I,pore-throat,,1000.0,rot_I_t45,,-14.817,per cent
+"Darcy-Forchheimer with constant tensor, drag",I,pore-throat,,1000.0,rot_I_t45,,-62.758,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,10.0,rot_P_111,,10.163,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,10.0,rot_P_111,,-3.368,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,30.0,rot_P_111,,16.212,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,30.0,rot_P_111,,-17.622,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,100.0,rot_P_111,,36.686,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,100.0,rot_P_111,,-44.081,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,300.0,rot_P_111,,45.738,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,300.0,rot_P_111,,-33.667,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,1000.0,rot_P_111,,48.15,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,1000.0,rot_P_111,,-19.179,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,10.0,rot_P_e25_111,,-29.568,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,10.0,rot_P_e25_111,,17.608,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,30.0,rot_P_e25_111,,-60.92,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,30.0,rot_P_e25_111,,-29.426,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,100.0,rot_P_e25_111,,-74.671,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,100.0,rot_P_e25_111,,19.383,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,300.0,rot_P_e25_111,,-83.699,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,300.0,rot_P_e25_111,,29.991,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,10.0,rot_P_e25_t00,,-40.113,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,30.0,rot_P_e25_t00,,-47.598,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,100.0,rot_P_e25_t00,,-77.553,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,300.0,rot_P_e25_t00,,-87.443,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,10.0,rot_P_e25_t30,,-37.591,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,10.0,rot_P_e25_t30,,4.212,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,30.0,rot_P_e25_t30,,-64.857,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,30.0,rot_P_e25_t30,,-35.895,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,100.0,rot_P_e25_t30,,-78.491,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,100.0,rot_P_e25_t30,,1.516,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,300.0,rot_P_e25_t30,,-86.629,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,300.0,rot_P_e25_t30,,6.52,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,10.0,rot_P_e25_t45,,-38.168,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,10.0,rot_P_e25_t45,,3.249,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,30.0,rot_P_e25_t45,,-64.635,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,30.0,rot_P_e25_t45,,-36.228,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,100.0,rot_P_e25_t45,,-78.153,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,100.0,rot_P_e25_t45,,2.644,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,300.0,rot_P_e25_t45,,-86.444,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,300.0,rot_P_e25_t45,,8.026,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,10.0,rot_P_e45_111,,9.861,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,10.0,rot_P_e45_111,,5.846,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,30.0,rot_P_e45_111,,12.409,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,30.0,rot_P_e45_111,,-5.764,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,100.0,rot_P_e45_111,,10.474,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,100.0,rot_P_e45_111,,-43.417,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,300.0,rot_P_e45_111,,10.75,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,300.0,rot_P_e45_111,,-30.694,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,10.0,rot_P_e45_t00,,3.793,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,30.0,rot_P_e45_t00,,19.285,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,100.0,rot_P_e45_t00,,95.236,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,300.0,rot_P_e45_t00,,59.822,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,1000.0,rot_P_e45_t00,,-13.47,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,10.0,rot_P_e45_t30,,3.61,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,10.0,rot_P_e45_t30,,-0.177,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,30.0,rot_P_e45_t30,,-10.101,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,30.0,rot_P_e45_t30,,-24.635,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,100.0,rot_P_e45_t30,,-21.706,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,100.0,rot_P_e45_t30,,-59.881,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,300.0,rot_P_e45_t30,,-21.084,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,300.0,rot_P_e45_t30,,-50.616,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,1000.0,rot_P_e45_t30,,-18.905,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,1000.0,rot_P_e45_t30,,-8.13,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,10.0,rot_P_e45_t45,,4.431,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,10.0,rot_P_e45_t45,,0.614,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,30.0,rot_P_e45_t45,,-6.659,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,30.0,rot_P_e45_t45,,-21.75,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,100.0,rot_P_e45_t45,,-16.317,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,100.0,rot_P_e45_t45,,-57.164,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,300.0,rot_P_e45_t45,,-17.025,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,300.0,rot_P_e45_t45,,-48.08,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,1000.0,rot_P_e45_t45,,-13.302,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,1000.0,rot_P_e45_t45,,-2.14,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,10.0,rot_P_e75_111,,10.247,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,10.0,rot_P_e75_111,,-6.253,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,30.0,rot_P_e75_111,,17.131,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,30.0,rot_P_e75_111,,-21.812,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,100.0,rot_P_e75_111,,51.15,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,100.0,rot_P_e75_111,,-24.366,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,300.0,rot_P_e75_111,,89.21,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,300.0,rot_P_e75_111,,-5.724,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,1000.0,rot_P_e75_111,,84.625,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,1000.0,rot_P_e75_111,,-7.161,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,10.0,rot_P_e75_t00,,17.601,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,30.0,rot_P_e75_t00,,49.808,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,100.0,rot_P_e75_t00,,97.938,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,300.0,rot_P_e75_t00,,100.607,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,1000.0,rot_P_e75_t00,,98.789,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,10.0,rot_P_e75_t30,,10.951,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,10.0,rot_P_e75_t30,,-5.654,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,30.0,rot_P_e75_t30,,12.869,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,30.0,rot_P_e75_t30,,-24.657,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,100.0,rot_P_e75_t30,,12.581,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,100.0,rot_P_e75_t30,,-43.18,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,300.0,rot_P_e75_t30,,32.741,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,300.0,rot_P_e75_t30,,-33.969,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,1000.0,rot_P_e75_t30,,44.58,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,1000.0,rot_P_e75_t30,,-27.3,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,10.0,rot_P_e75_t45,,10.163,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,10.0,rot_P_e75_t45,,-6.325,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,30.0,rot_P_e75_t45,,20.08,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,30.0,rot_P_e75_t45,,-19.844,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,100.0,rot_P_e75_t45,,21.502,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,100.0,rot_P_e75_t45,,-38.338,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,300.0,rot_P_e75_t45,,38.628,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,300.0,rot_P_e75_t45,,-30.943,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,1000.0,rot_P_e75_t45,,61.01,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,1000.0,rot_P_e75_t45,,-19.108,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,10.0,rot_P_t00,,14.003,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,30.0,rot_P_t00,,41.072,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,100.0,rot_P_t00,,144.211,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,300.0,rot_P_t00,,119.65,per cent
+"Ergun 1952, drag along the axis",P,pore-throat,,1000.0,rot_P_t00,,83.546,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,10.0,rot_P_t15,,11.528,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,10.0,rot_P_t15,,-2.171,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,30.0,rot_P_t15,,17.262,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,30.0,rot_P_t15,,-16.879,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,100.0,rot_P_t15,,38.081,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,100.0,rot_P_t15,,-43.458,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,300.0,rot_P_t15,,68.921,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,300.0,rot_P_t15,,-23.222,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,1000.0,rot_P_t15,,40.751,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,1000.0,rot_P_t15,,-23.091,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,10.0,rot_P_t30,,8.743,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,10.0,rot_P_t30,,-4.614,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,30.0,rot_P_t30,,4.339,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,30.0,rot_P_t30,,-26.038,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,100.0,rot_P_t30,,-7.682,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,100.0,rot_P_t30,,-62.198,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,300.0,rot_P_t30,,2.676,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,300.0,rot_P_t30,,-53.282,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,1000.0,rot_P_t30,,7.825,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,1000.0,rot_P_t30,,-41.179,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,10.0,rot_P_t45,,8.391,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,10.0,rot_P_t45,,-4.922,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,30.0,rot_P_t45,,10.698,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,30.0,rot_P_t45,,-21.53,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,100.0,rot_P_t45,,2.935,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,100.0,rot_P_t45,,-57.847,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,300.0,rot_P_t45,,9.198,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,300.0,rot_P_t45,,-50.283,per cent
+"Ergun 1952, drag in all other directions",P,pore-throat,,1000.0,rot_P_t45,,20.944,per cent
+"Darcy-Forchheimer with constant tensor, drag",P,pore-throat,,1000.0,rot_P_t45,,-34.031,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,10.0,rot_S_111,,6.944,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,10.0,rot_S_111,,-0.47,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,30.0,rot_S_111,,9.865,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,30.0,rot_S_111,,-2.312,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,100.0,rot_S_111,,16.946,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,100.0,rot_S_111,,5.995,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,300.0,rot_S_111,,20.85,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,300.0,rot_S_111,,18.779,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,1000.0,rot_S_111,,30.955,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,1000.0,rot_S_111,,7.624,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,10.0,rot_S_111r,,6.725,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,30.0,rot_S_111r,,6.359,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,100.0,rot_S_111r,,3.144,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,300.0,rot_S_111r,,5.235,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,1000.0,rot_S_111r,,14.519,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,10.0,rot_S_e20_111,,1.013,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,10.0,rot_S_e20_111,,-1.749,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,30.0,rot_S_e20_111,,-13.35,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,30.0,rot_S_e20_111,,-5.539,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,100.0,rot_S_e20_111,,-32.647,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,100.0,rot_S_e20_111,,-9.232,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,300.0,rot_S_e20_111,,-46.413,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,300.0,rot_S_e20_111,,-13.683,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,10.0,rot_S_e20_t00,,2.811,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,30.0,rot_S_e20_t00,,-8.27,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,100.0,rot_S_e20_t00,,-25.802,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,300.0,rot_S_e20_t00,,-37.919,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,10.0,rot_S_e20_t30,,1.742,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,10.0,rot_S_e20_t30,,-1.04,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,30.0,rot_S_e20_t30,,-12.466,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,30.0,rot_S_e20_t30,,-4.574,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,100.0,rot_S_e20_t30,,-33.915,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,100.0,rot_S_e20_t30,,-10.934,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,300.0,rot_S_e20_t30,,-43.313,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,300.0,rot_S_e20_t30,,-8.685,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,10.0,rot_S_e20_t45,,1.403,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,10.0,rot_S_e20_t45,,-1.37,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,30.0,rot_S_e20_t45,,-13.763,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,30.0,rot_S_e20_t45,,-5.988,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,100.0,rot_S_e20_t45,,-34.901,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,100.0,rot_S_e20_t45,,-12.262,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,300.0,rot_S_e20_t45,,-45.19,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,300.0,rot_S_e20_t45,,-11.712,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,10.0,rot_S_e40_111,,5.589,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,10.0,rot_S_e40_111,,-1.038,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,30.0,rot_S_e40_111,,3.192,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,30.0,rot_S_e40_111,,-6.225,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,100.0,rot_S_e40_111,,0.712,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,100.0,rot_S_e40_111,,-10.783,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,300.0,rot_S_e40_111,,1.353,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,300.0,rot_S_e40_111,,-2.988,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,1000.0,rot_S_e40_111,,3.001,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,1000.0,rot_S_e40_111,,-4.037,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,10.0,rot_S_e40_t00,,6.697,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,30.0,rot_S_e40_t00,,10.041,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,100.0,rot_S_e40_t00,,12.884,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,300.0,rot_S_e40_t00,,4.448,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,1000.0,rot_S_e40_t00,,7.342,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,10.0,rot_S_e40_t30,,6.115,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,10.0,rot_S_e40_t30,,-0.545,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,30.0,rot_S_e40_t30,,5.091,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,30.0,rot_S_e40_t30,,-4.499,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,100.0,rot_S_e40_t30,,-0.159,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,100.0,rot_S_e40_t30,,-11.555,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,300.0,rot_S_e40_t30,,-4.03,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,300.0,rot_S_e40_t30,,-8.136,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,1000.0,rot_S_e40_t30,,-16.226,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,1000.0,rot_S_e40_t30,,-21.962,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,10.0,rot_S_e40_t45,,5.945,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,10.0,rot_S_e40_t45,,-0.704,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,30.0,rot_S_e40_t45,,4.269,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,30.0,rot_S_e40_t45,,-5.246,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,100.0,rot_S_e40_t45,,-4.958,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,100.0,rot_S_e40_t45,,-15.806,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,300.0,rot_S_e40_t45,,-3.136,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,300.0,rot_S_e40_t45,,-7.28,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,1000.0,rot_S_e40_t45,,-18.303,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,1000.0,rot_S_e40_t45,,-23.896,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,10.0,rot_S_e85_111,,8.949,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,10.0,rot_S_e85_111,,0.008,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,30.0,rot_S_e85_111,,17.172,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,30.0,rot_S_e85_111,,0.63,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,100.0,rot_S_e85_111,,39.554,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,100.0,rot_S_e85_111,,5.024,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,300.0,rot_S_e85_111,,83.15,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,300.0,rot_S_e85_111,,10.902,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,1000.0,rot_S_e85_111,,122.579,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,1000.0,rot_S_e85_111,,10.621,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,10.0,rot_S_e85_t00,,8.94,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,30.0,rot_S_e85_t00,,16.439,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,100.0,rot_S_e85_t00,,32.879,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,300.0,rot_S_e85_t00,,65.17,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,1000.0,rot_S_e85_t00,,101.21,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,10.0,rot_S_e85_t30,,8.856,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,10.0,rot_S_e85_t30,,-0.078,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,30.0,rot_S_e85_t30,,15.198,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,30.0,rot_S_e85_t30,,-1.066,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,100.0,rot_S_e85_t30,,27.46,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,100.0,rot_S_e85_t30,,-4.078,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,300.0,rot_S_e85_t30,,57.984,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,300.0,rot_S_e85_t30,,-4.365,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,1000.0,rot_S_e85_t30,,92.773,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,1000.0,rot_S_e85_t30,,-4.206,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,10.0,rot_S_e85_t45,,8.826,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,10.0,rot_S_e85_t45,,-0.105,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,30.0,rot_S_e85_t45,,14.771,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,30.0,rot_S_e85_t45,,-1.432,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,100.0,rot_S_e85_t45,,26.382,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,100.0,rot_S_e85_t45,,-4.889,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,300.0,rot_S_e85_t45,,50.065,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,300.0,rot_S_e85_t45,,-9.158,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,1000.0,rot_S_e85_t45,,89.38,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,1000.0,rot_S_e85_t45,,-5.845,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,10.0,rot_S_t00,,7.449,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,30.0,rot_S_t00,,12.465,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,100.0,rot_S_t00,,10.332,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,300.0,rot_S_t00,,1.794,per cent
+"Ergun 1952, drag along the axis",S,tortuous,,1000.0,rot_S_t00,,21.702,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,10.0,rot_S_t15,,7.336,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,10.0,rot_S_t15,,-0.105,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,30.0,rot_S_t15,,11.182,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,30.0,rot_S_t15,,-1.141,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,100.0,rot_S_t15,,12.201,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,100.0,rot_S_t15,,1.694,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,300.0,rot_S_t15,,12.769,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,300.0,rot_S_t15,,10.849,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,1000.0,rot_S_t15,,25.659,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,1000.0,rot_S_t15,,3.271,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,10.0,rot_S_t30,,7.12,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,10.0,rot_S_t30,,-0.306,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,30.0,rot_S_t30,,9.195,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,30.0,rot_S_t30,,-2.907,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,100.0,rot_S_t30,,6.614,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,100.0,rot_S_t30,,-3.369,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,300.0,rot_S_t30,,10.173,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,300.0,rot_S_t30,,8.281,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,1000.0,rot_S_t30,,22.287,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,1000.0,rot_S_t30,,0.507,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,10.0,rot_S_t45,,7.017,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,10.0,rot_S_t45,,-0.402,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,30.0,rot_S_t45,,8.347,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,30.0,rot_S_t45,,-3.662,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,100.0,rot_S_t45,,4.276,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,100.0,rot_S_t45,,-5.489,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,300.0,rot_S_t45,,18.628,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,300.0,rot_S_t45,,16.605,per cent
+"Ergun 1952, drag in all other directions",S,tortuous,,1000.0,rot_S_t45,,26.077,per cent
+"Darcy-Forchheimer with constant tensor, drag",S,tortuous,,1000.0,rot_S_t45,,3.616,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,10.0,rot_V_111,,12.261,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,10.0,rot_V_111,,3.943,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,30.0,rot_V_111,,30.133,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,30.0,rot_V_111,,16.003,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,100.0,rot_V_111,,74.506,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,100.0,rot_V_111,,29.138,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,300.0,rot_V_111,,104.311,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,300.0,rot_V_111,,49.74,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,1000.0,rot_V_111,,135.617,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,1000.0,rot_V_111,,59.147,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,10.0,rot_V_e40_111,,-6.547,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,10.0,rot_V_e40_111,,-0.211,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,30.0,rot_V_e40_111,,-28.149,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,30.0,rot_V_e40_111,,6.42,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,100.0,rot_V_e40_111,,-53.09,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,100.0,rot_V_e40_111,,15.718,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,300.0,rot_V_e40_111,,-63.83,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,300.0,rot_V_e40_111,,11.234,per cent
+"Ergun 1952, drag along the axis",V,pore-throat,,10.0,rot_V_e40_t00,,-6.349,per cent
+"Ergun 1952, drag along the axis",V,pore-throat,,30.0,rot_V_e40_t00,,-31.557,per cent
+"Ergun 1952, drag along the axis",V,pore-throat,,100.0,rot_V_e40_t00,,-59.144,per cent
+"Ergun 1952, drag along the axis",V,pore-throat,,300.0,rot_V_e40_t00,,-67.49,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,10.0,rot_V_e40_t30,,-5.667,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,10.0,rot_V_e40_t30,,0.728,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,30.0,rot_V_e40_t30,,-25.852,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,30.0,rot_V_e40_t30,,8.298,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,100.0,rot_V_e40_t30,,-50.863,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,100.0,rot_V_e40_t30,,20.318,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,300.0,rot_V_e40_t30,,-64.76,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,300.0,rot_V_e40_t30,,8.382,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,10.0,rot_V_e40_t45,,-5.445,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,10.0,rot_V_e40_t45,,0.965,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,30.0,rot_V_e40_t45,,-23.987,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,30.0,rot_V_e40_t45,,11.014,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,100.0,rot_V_e40_t45,,-45.828,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,100.0,rot_V_e40_t45,,32.661,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,300.0,rot_V_e40_t45,,-65.021,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,300.0,rot_V_e40_t45,,7.576,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,10.0,rot_V_e50_111,,4.293,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,10.0,rot_V_e50_111,,4.777,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,30.0,rot_V_e50_111,,2.361,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,30.0,rot_V_e50_111,,24.324,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,100.0,rot_V_e50_111,,-3.483,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,100.0,rot_V_e50_111,,43.444,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,300.0,rot_V_e50_111,,-10.181,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,300.0,rot_V_e50_111,,66.502,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,1000.0,rot_V_e50_111,,-23.187,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,1000.0,rot_V_e50_111,,41.327,per cent
+"Ergun 1952, drag along the axis",V,pore-throat,,10.0,rot_V_e50_t00,,-0.462,per cent
+"Ergun 1952, drag along the axis",V,pore-throat,,30.0,rot_V_e50_t00,,-17.666,per cent
+"Ergun 1952, drag along the axis",V,pore-throat,,100.0,rot_V_e50_t00,,-32.728,per cent
+"Ergun 1952, drag along the axis",V,pore-throat,,300.0,rot_V_e50_t00,,-46.042,per cent
+"Ergun 1952, drag along the axis",V,pore-throat,,1000.0,rot_V_e50_t00,,-45.873,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,10.0,rot_V_e50_t30,,2.238,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,10.0,rot_V_e50_t30,,2.713,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,30.0,rot_V_e50_t30,,-9.205,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,30.0,rot_V_e50_t30,,10.277,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,100.0,rot_V_e50_t30,,-15.093,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,100.0,rot_V_e50_t30,,26.21,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,300.0,rot_V_e50_t30,,-32.465,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,300.0,rot_V_e50_t30,,25.09,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,1000.0,rot_V_e50_t30,,-44.299,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,1000.0,rot_V_e50_t30,,2.382,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,10.0,rot_V_e50_t45,,3.175,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,10.0,rot_V_e50_t45,,3.653,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,30.0,rot_V_e50_t45,,-4.084,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,30.0,rot_V_e50_t45,,16.496,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,100.0,rot_V_e50_t45,,-9.002,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,100.0,rot_V_e50_t45,,35.429,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,300.0,rot_V_e50_t45,,-27.38,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,300.0,rot_V_e50_t45,,34.495,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,1000.0,rot_V_e50_t45,,-40.922,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,1000.0,rot_V_e50_t45,,8.429,per cent
+"Ergun 1952, drag along the axis",V,pore-throat,,10.0,rot_V_t00,,8.003,per cent
+"Ergun 1952, drag along the axis",V,pore-throat,,30.0,rot_V_t00,,12.18,per cent
+"Ergun 1952, drag along the axis",V,pore-throat,,100.0,rot_V_t00,,35.132,per cent
+"Ergun 1952, drag along the axis",V,pore-throat,,300.0,rot_V_t00,,36.685,per cent
+"Ergun 1952, drag along the axis",V,pore-throat,,1000.0,rot_V_t00,,47.989,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,10.0,rot_V_t15,,8.763,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,10.0,rot_V_t15,,0.704,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,30.0,rot_V_t15,,12.67,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,30.0,rot_V_t15,,0.436,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,100.0,rot_V_t15,,22.028,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,100.0,rot_V_t15,,-9.698,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,300.0,rot_V_t15,,51.804,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,300.0,rot_V_t15,,11.036,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,1000.0,rot_V_t15,,58.413,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,1000.0,rot_V_t15,,7.066,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,10.0,rot_V_t30,,10.34,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,10.0,rot_V_t30,,2.164,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,30.0,rot_V_t30,,19.463,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,30.0,rot_V_t30,,6.492,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,100.0,rot_V_t30,,42.733,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,100.0,rot_V_t30,,5.625,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,300.0,rot_V_t30,,49.165,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,300.0,rot_V_t30,,9.099,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,1000.0,rot_V_t30,,63.896,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,1000.0,rot_V_t30,,10.744,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,10.0,rot_V_t45,,11.145,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,10.0,rot_V_t45,,2.909,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,30.0,rot_V_t45,,23.853,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,30.0,rot_V_t45,,10.406,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,100.0,rot_V_t45,,45.203,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,100.0,rot_V_t45,,7.453,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,300.0,rot_V_t45,,47.188,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,300.0,rot_V_t45,,7.637,per cent
+"Ergun 1952, drag in all other directions",V,pore-throat,,1000.0,rot_V_t45,,64.943,per cent
+"Darcy-Forchheimer with constant tensor, drag",V,pore-throat,,1000.0,rot_V_t45,,11.442,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wr_D_e15_111,,-0.453,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wr_D_e15_t30,,0.119,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wr_D_e25_111,,-0.082,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wr_D_e25_t30,,0.028,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wr_D_e35_111,,-0.043,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wr_D_e35_t30,,0.017,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wr_D_e45_111,,-0.073,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wr_D_e45_t30,,0.014,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wr_D_e55_111,,-0.149,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wr_D_e55_t30,,0.014,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wr_D_e75_111,,-0.324,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wr_D_e75_t30,,0.011,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wr_D_e85_111,,-0.394,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wr_D_e85_t30,,0.005,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wr_D_e90_111,,-0.42,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wr_D_e90_t30,,0.001,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wr_G_e15_111,,1.119,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wr_G_e15_t30,,0.004,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wr_G_e25_111,,0.766,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wr_G_e25_t30,,0.009,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wr_G_e35_111,,0.489,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wr_G_e35_t30,,0.008,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wr_G_e45_111,,0.315,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wr_G_e45_t30,,0.004,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wr_G_e55_111,,0.278,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wr_G_e55_t30,,0.0,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wr_G_e75_111,,0.46,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wr_G_e75_t30,,0.0,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wr_G_e85_111,,0.595,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wr_G_e85_t30,,0.001,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wr_G_e95_111,,0.661,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wr_G_e95_t30,,0.001,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wr_I_e15_111,,0.054,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wr_I_e15_t30,,0.182,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wr_I_e25_111,,0.125,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wr_I_e25_t30,,0.033,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wr_I_e35_111,,0.049,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wr_I_e35_t30,,-0.001,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wr_I_e45_111,,0.005,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wr_I_e45_t30,,-0.001,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wr_I_e55_111,,-0.026,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wr_I_e55_t30,,0.011,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wr_I_e75_111,,0.026,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wr_I_e75_t30,,0.041,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wr_I_e85_111,,0.104,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wr_I_e85_t30,,0.051,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wr_I_e90_111,,0.151,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wr_I_e90_t30,,0.051,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wr_P_e25_111,,-0.049,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wr_P_e25_t30,,0.607,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wr_P_e30_111,,0.099,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wr_P_e30_t30,,0.255,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wr_P_e35_111,,0.27,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wr_P_e35_t30,,0.149,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wr_P_e45_111,,0.51,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wr_P_e45_t30,,0.048,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wr_P_e55_111,,0.535,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wr_P_e55_t30,,0.003,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wr_P_e60_111,,0.508,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wr_P_e60_t30,,-0.003,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wr_P_e70_111,,0.427,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wr_P_e70_t30,,0.008,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wr_P_e75_111,,0.37,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wr_P_e75_t30,,0.019,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wr_S_e20_111,,8.502,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wr_S_e20_t30,,0.002,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wr_S_e30_111,,2.22,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wr_S_e30_t30,,0.001,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wr_S_e40_111,,0.886,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wr_S_e40_t30,,0.0,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wr_S_e50_111,,0.407,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wr_S_e50_t30,,0.0,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wr_S_e60_111,,0.148,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wr_S_e60_t30,,0.0,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wr_S_e70_111,,-0.022,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wr_S_e70_t30,,0.0,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wr_S_e80_111,,-0.101,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wr_S_e80_t30,,0.0,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wr_S_e85_111,,-0.241,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wr_S_e85_t30,,0.0,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",V,pore-throat,,,wr_V_e45_111,,-0.075,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",V,pore-throat,,,wr_V_e45_t30,,0.001,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",V,pore-throat,,,wr_V_e50_111,,-0.04,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",V,pore-throat,,,wr_V_e50_t30,,0.01,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",V,pore-throat,,,wr_V_e55_111,,-0.006,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",V,pore-throat,,,wr_V_e55_t30,,0.018,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",V,pore-throat,,,wr_V_e60_111,,0.02,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",V,pore-throat,,,wr_V_e60_t30,,0.023,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wrot_D_111,,-0.238,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",D,tortuous,,,wrot_D_t30,,0.014,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wrot_G_111,,0.341,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",G,tortuous,,,wrot_G_t30,,-0.001,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wrot_I_111,,-0.02,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",I,pore-throat,,,wrot_I_t30,,0.026,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wrot_P_111,,0.472,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",P,pore-throat,,,wrot_P_t30,,-0.001,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wrot_S_111,,0.051,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",S,tortuous,,,wrot_S_t30,,0.0,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",V,pore-throat,,,wrot_V_111,,-0.014,per cent
+"Mei and Auriault 1991, cubic law, excess drag at Re = 1",V,pore-throat,,,wrot_V_t30,,0.018,per cent
+"Orgeas 2007, potential, deflection",G,tortuous,,7.0,,,0.05,degrees
+"Orgeas 2007, potential, deflection",G,tortuous,,7.0,,,0.005,degrees
+"Orgeas 2007, potential, deflection",G,tortuous,,10.0,,,0.173,degrees
+"Orgeas 2007, potential, deflection",G,tortuous,,10.0,,,0.091,degrees
+"Orgeas 2007, potential, deflection",G,tortuous,,30.0,,,2.02,degrees
+"Orgeas 2007, potential, deflection",G,tortuous,,30.0,,,2.451,degrees
+"Orgeas 2007, potential, deflection",G,tortuous,,100.0,,,4.546,degrees
+"Orgeas 2007, potential, deflection",G,tortuous,,100.0,,,4.416,degrees
+"Orgeas 2007, potential, deflection",D,tortuous,,7.0,,,0.069,degrees
+"Orgeas 2007, potential, deflection",D,tortuous,,7.0,,,0.055,degrees
+"Orgeas 2007, potential, deflection",D,tortuous,,10.0,,,0.139,degrees
+"Orgeas 2007, potential, deflection",D,tortuous,,10.0,,,0.105,degrees
+"Orgeas 2007, potential, deflection",D,tortuous,,30.0,,,0.742,degrees
+"Orgeas 2007, potential, deflection",D,tortuous,,30.0,,,1.696,degrees
+"Orgeas 2007, potential, deflection",D,tortuous,,100.0,,,1.091,degrees
+"Orgeas 2007, potential, deflection",D,tortuous,,100.0,,,10.747,degrees
+"Orgeas 2007, potential, deflection",S,tortuous,,7.0,,,0.004,degrees
+"Orgeas 2007, potential, deflection",S,tortuous,,7.0,,,0.003,degrees
+"Orgeas 2007, potential, deflection",S,tortuous,,10.0,,,0.015,degrees
+"Orgeas 2007, potential, deflection",S,tortuous,,10.0,,,0.015,degrees
+"Orgeas 2007, potential, deflection",S,tortuous,,30.0,,,0.966,degrees
+"Orgeas 2007, potential, deflection",S,tortuous,,30.0,,,0.727,degrees
+"Orgeas 2007, potential, deflection",S,tortuous,,100.0,,,0.387,degrees
+"Orgeas 2007, potential, deflection",S,tortuous,,100.0,,,3.396,degrees
+"Orgeas 2007, potential, deflection",P,pore-throat,,7.0,,,0.413,degrees
+"Orgeas 2007, potential, deflection",P,pore-throat,,7.0,,,0.102,degrees
+"Orgeas 2007, potential, deflection",P,pore-throat,,10.0,,,1.293,degrees
+"Orgeas 2007, potential, deflection",P,pore-throat,,10.0,,,0.162,degrees
+"Orgeas 2007, potential, deflection",P,pore-throat,,30.0,,,8.614,degrees
+"Orgeas 2007, potential, deflection",P,pore-throat,,30.0,,,1.768,degrees
+"Orgeas 2007, potential, deflection",P,pore-throat,,100.0,,,1.514,degrees
+"Orgeas 2007, potential, deflection",P,pore-throat,,100.0,,,10.234,degrees
+"Orgeas 2007, potential, deflection",I,pore-throat,,7.0,,,0.163,degrees
+"Orgeas 2007, potential, deflection",I,pore-throat,,7.0,,,0.212,degrees
+"Orgeas 2007, potential, deflection",I,pore-throat,,10.0,,,0.422,degrees
+"Orgeas 2007, potential, deflection",I,pore-throat,,10.0,,,0.609,degrees
+"Orgeas 2007, potential, deflection",I,pore-throat,,30.0,,,3.013,degrees
+"Orgeas 2007, potential, deflection",I,pore-throat,,30.0,,,9.237,degrees
+"Orgeas 2007, potential, deflection",I,pore-throat,,100.0,,,12.027,degrees
+"Orgeas 2007, potential, deflection",I,pore-throat,,100.0,,,16.148,degrees
+"Orgeas 2007, potential, deflection",V,pore-throat,,7.0,,,0.07,degrees
+"Orgeas 2007, potential, deflection",V,pore-throat,,7.0,,,0.054,degrees
+"Orgeas 2007, potential, deflection",V,pore-throat,,10.0,,,0.191,degrees
+"Orgeas 2007, potential, deflection",V,pore-throat,,10.0,,,0.14,degrees
+"Orgeas 2007, potential, deflection",V,pore-throat,,30.0,,,1.106,degrees
+"Orgeas 2007, potential, deflection",V,pore-throat,,30.0,,,1.159,degrees
+"Orgeas 2007, potential, deflection",V,pore-throat,,100.0,,,8.793,degrees
+"Orgeas 2007, potential, deflection",V,pore-throat,,100.0,,,1.283,degrees
+"layered-medium model, drag, streamwise",G,tortuous,,10.0,,amplitude 0.10,0.371,per cent
+"layers of Ergun, drag, streamwise",G,tortuous,,10.0,,amplitude 0.10,0.532,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",G,tortuous,,10.0,,amplitude 0.10,-10.609,per cent
+"layered-medium model, drag, streamwise",G,tortuous,,30.0,,amplitude 0.10,0.412,per cent
+"layers of Ergun, drag, streamwise",G,tortuous,,30.0,,amplitude 0.10,-0.673,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",G,tortuous,,30.0,,amplitude 0.10,-7.872,per cent
+"layered-medium model, drag, streamwise",G,tortuous,,100.0,,amplitude 0.10,2.512,per cent
+"layers of Ergun, drag, streamwise",G,tortuous,,100.0,,amplitude 0.10,4.49,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",G,tortuous,,100.0,,amplitude 0.10,-2.747,per cent
+"layered-medium model, drag, streamwise",G,tortuous,,300.0,,amplitude 0.10,4.199,per cent
+"layers of Ergun, drag, streamwise",G,tortuous,,300.0,,amplitude 0.10,6.199,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",G,tortuous,,300.0,,amplitude 0.10,1.896,per cent
+"layered-medium model, drag, streamwise",G,tortuous,,1000.0,,amplitude 0.10,0.664,per cent
+"layers of Ergun, drag, streamwise",G,tortuous,,1000.0,,amplitude 0.10,-4.402,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",G,tortuous,,1000.0,,amplitude 0.10,-0.131,per cent
+"layered-medium model, drag, transverse",G,tortuous,,10.0,,amplitude 0.10,-0.11,per cent
+"layers of Ergun, drag, transverse",G,tortuous,,10.0,,amplitude 0.10,0.271,per cent
+"layered-medium model, drag, transverse",G,tortuous,,30.0,,amplitude 0.10,0.17,per cent
+"layers of Ergun, drag, transverse",G,tortuous,,30.0,,amplitude 0.10,3.528,per cent
+"layered-medium model, drag, transverse",G,tortuous,,100.0,,amplitude 0.10,3.541,per cent
+"layers of Ergun, drag, transverse",G,tortuous,,100.0,,amplitude 0.10,10.26,per cent
+"layered-medium model, drag, transverse",G,tortuous,,300.0,,amplitude 0.10,4.417,per cent
+"layers of Ergun, drag, transverse",G,tortuous,,300.0,,amplitude 0.10,15.066,per cent
+"layered-medium model, drag, transverse",G,tortuous,,1000.0,,amplitude 0.10,1.245,per cent
+"layers of Ergun, drag, transverse",G,tortuous,,1000.0,,amplitude 0.10,3.937,per cent
+"layered-medium model, drag, streamwise",D,tortuous,,10.0,,amplitude 0.10,0.03,per cent
+"layers of Ergun, drag, streamwise",D,tortuous,,10.0,,amplitude 0.10,0.065,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",D,tortuous,,10.0,,amplitude 0.10,-12.194,per cent
+"layered-medium model, drag, streamwise",D,tortuous,,30.0,,amplitude 0.10,-0.14,per cent
+"layers of Ergun, drag, streamwise",D,tortuous,,30.0,,amplitude 0.10,0.019,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",D,tortuous,,30.0,,amplitude 0.10,-10.605,per cent
+"layered-medium model, drag, streamwise",D,tortuous,,100.0,,amplitude 0.10,6.496,per cent
+"layers of Ergun, drag, streamwise",D,tortuous,,100.0,,amplitude 0.10,8.934,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",D,tortuous,,100.0,,amplitude 0.10,-0.82,per cent
+"layered-medium model, drag, streamwise",D,tortuous,,300.0,,amplitude 0.10,1.636,per cent
+"layers of Ergun, drag, streamwise",D,tortuous,,300.0,,amplitude 0.10,0.829,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",D,tortuous,,300.0,,amplitude 0.10,-1.84,per cent
+"layered-medium model, drag, streamwise",D,tortuous,,1000.0,,amplitude 0.10,3.082,per cent
+"layers of Ergun, drag, streamwise",D,tortuous,,1000.0,,amplitude 0.10,-1.991,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",D,tortuous,,1000.0,,amplitude 0.10,1.897,per cent
+"layered-medium model, drag, transverse",D,tortuous,,10.0,,amplitude 0.10,-0.2,per cent
+"layers of Ergun, drag, transverse",D,tortuous,,10.0,,amplitude 0.10,0.22,per cent
+"layered-medium model, drag, transverse",D,tortuous,,30.0,,amplitude 0.10,-0.685,per cent
+"layers of Ergun, drag, transverse",D,tortuous,,30.0,,amplitude 0.10,-0.401,per cent
+"layered-medium model, drag, transverse",D,tortuous,,100.0,,amplitude 0.10,0.271,per cent
+"layers of Ergun, drag, transverse",D,tortuous,,100.0,,amplitude 0.10,0.951,per cent
+"layered-medium model, drag, transverse",D,tortuous,,300.0,,amplitude 0.10,2.68,per cent
+"layers of Ergun, drag, transverse",D,tortuous,,300.0,,amplitude 0.10,3.594,per cent
+"layered-medium model, drag, transverse",D,tortuous,,1000.0,,amplitude 0.10,-1.449,per cent
+"layers of Ergun, drag, transverse",D,tortuous,,1000.0,,amplitude 0.10,-2.047,per cent
+"layered-medium model, drag, streamwise",S,tortuous,,10.0,,amplitude 0.10,0.291,per cent
+"layers of Ergun, drag, streamwise",S,tortuous,,10.0,,amplitude 0.10,0.23,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",S,tortuous,,10.0,,amplitude 0.10,-12.506,per cent
+"layered-medium model, drag, streamwise",S,tortuous,,30.0,,amplitude 0.10,0.13,per cent
+"layers of Ergun, drag, streamwise",S,tortuous,,30.0,,amplitude 0.10,0.055,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",S,tortuous,,30.0,,amplitude 0.10,-11.054,per cent
+"layered-medium model, drag, streamwise",S,tortuous,,100.0,,amplitude 0.10,4.537,per cent
+"layers of Ergun, drag, streamwise",S,tortuous,,100.0,,amplitude 0.10,6.771,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",S,tortuous,,100.0,,amplitude 0.10,-3.126,per cent
+"layered-medium model, drag, streamwise",S,tortuous,,300.0,,amplitude 0.10,5.075,per cent
+"layers of Ergun, drag, streamwise",S,tortuous,,300.0,,amplitude 0.10,14.913,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",S,tortuous,,300.0,,amplitude 0.10,1.618,per cent
+"layered-medium model, drag, streamwise",S,tortuous,,1000.0,,amplitude 0.10,-4.834,per cent
+"layers of Ergun, drag, streamwise",S,tortuous,,1000.0,,amplitude 0.10,6.992,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",S,tortuous,,1000.0,,amplitude 0.10,-6.138,per cent
+"layered-medium model, drag, transverse",S,tortuous,,10.0,,amplitude 0.10,-0.01,per cent
+"layers of Ergun, drag, transverse",S,tortuous,,10.0,,amplitude 0.10,0.399,per cent
+"layered-medium model, drag, transverse",S,tortuous,,30.0,,amplitude 0.10,-0.03,per cent
+"layers of Ergun, drag, transverse",S,tortuous,,30.0,,amplitude 0.10,0.29,per cent
+"layered-medium model, drag, transverse",S,tortuous,,100.0,,amplitude 0.10,2.934,per cent
+"layers of Ergun, drag, transverse",S,tortuous,,100.0,,amplitude 0.10,1.927,per cent
+"layered-medium model, drag, transverse",S,tortuous,,300.0,,amplitude 0.10,2.48,per cent
+"layers of Ergun, drag, transverse",S,tortuous,,300.0,,amplitude 0.10,15.224,per cent
+"layered-medium model, drag, transverse",S,tortuous,,1000.0,,amplitude 0.10,-0.872,per cent
+"layers of Ergun, drag, transverse",S,tortuous,,1000.0,,amplitude 0.10,11.723,per cent
+"layered-medium model, drag, streamwise",P,pore-throat,,10.0,,amplitude 0.10,-0.882,per cent
+"layers of Ergun, drag, streamwise",P,pore-throat,,10.0,,amplitude 0.10,-2.284,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",P,pore-throat,,10.0,,amplitude 0.10,-14.907,per cent
+"layered-medium model, drag, streamwise",P,pore-throat,,30.0,,amplitude 0.10,-3.754,per cent
+"layers of Ergun, drag, streamwise",P,pore-throat,,30.0,,amplitude 0.10,-6.178,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",P,pore-throat,,30.0,,amplitude 0.10,-15.64,per cent
+"layered-medium model, drag, streamwise",P,pore-throat,,100.0,,amplitude 0.10,-7.561,per cent
+"layers of Ergun, drag, streamwise",P,pore-throat,,100.0,,amplitude 0.10,-13.035,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",P,pore-throat,,100.0,,amplitude 0.10,-17.147,per cent
+"layered-medium model, drag, streamwise",P,pore-throat,,300.0,,amplitude 0.10,-21.655,per cent
+"layers of Ergun, drag, streamwise",P,pore-throat,,300.0,,amplitude 0.10,-26.692,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",P,pore-throat,,300.0,,amplitude 0.10,-25.008,per cent
+"layered-medium model, drag, streamwise",P,pore-throat,,1000.0,,amplitude 0.10,-10.603,per cent
+"layers of Ergun, drag, streamwise",P,pore-throat,,1000.0,,amplitude 0.10,-23.994,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",P,pore-throat,,1000.0,,amplitude 0.10,-11.47,per cent
+"layered-medium model, drag, transverse",P,pore-throat,,10.0,,amplitude 0.10,-0.596,per cent
+"layers of Ergun, drag, transverse",P,pore-throat,,10.0,,amplitude 0.10,2.215,per cent
+"layered-medium model, drag, transverse",P,pore-throat,,30.0,,amplitude 0.10,0.837,per cent
+"layers of Ergun, drag, transverse",P,pore-throat,,30.0,,amplitude 0.10,3.994,per cent
+"layered-medium model, drag, transverse",P,pore-throat,,100.0,,amplitude 0.10,-8.517,per cent
+"layers of Ergun, drag, transverse",P,pore-throat,,100.0,,amplitude 0.10,-15.39,per cent
+"layered-medium model, drag, transverse",P,pore-throat,,300.0,,amplitude 0.10,-4.04,per cent
+"layers of Ergun, drag, transverse",P,pore-throat,,300.0,,amplitude 0.10,-8.929,per cent
+"layered-medium model, drag, transverse",P,pore-throat,,1000.0,,amplitude 0.10,-2.979,per cent
+"layers of Ergun, drag, transverse",P,pore-throat,,1000.0,,amplitude 0.10,-5.109,per cent
+"layered-medium model, drag, streamwise",I,pore-throat,,10.0,,amplitude 0.10,0.07,per cent
+"layers of Ergun, drag, streamwise",I,pore-throat,,10.0,,amplitude 0.10,-0.138,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",I,pore-throat,,10.0,,amplitude 0.10,-12.219,per cent
+"layered-medium model, drag, streamwise",I,pore-throat,,30.0,,amplitude 0.10,-0.725,per cent
+"layers of Ergun, drag, streamwise",I,pore-throat,,30.0,,amplitude 0.10,-1.106,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",I,pore-throat,,30.0,,amplitude 0.10,-12.211,per cent
+"layered-medium model, drag, streamwise",I,pore-throat,,100.0,,amplitude 0.10,-4.04,per cent
+"layers of Ergun, drag, streamwise",I,pore-throat,,100.0,,amplitude 0.10,-4.53,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",I,pore-throat,,100.0,,amplitude 0.10,-14.25,per cent
+"layered-medium model, drag, streamwise",I,pore-throat,,300.0,,amplitude 0.10,-24.75,per cent
+"layers of Ergun, drag, streamwise",I,pore-throat,,300.0,,amplitude 0.10,-17.648,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",I,pore-throat,,300.0,,amplitude 0.10,-29.957,per cent
+"layered-medium model, drag, streamwise",I,pore-throat,,1000.0,,amplitude 0.10,-6.402,per cent
+"layers of Ergun, drag, streamwise",I,pore-throat,,1000.0,,amplitude 0.10,-10.507,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",I,pore-throat,,1000.0,,amplitude 0.10,-8.19,per cent
+"layered-medium model, drag, transverse",I,pore-throat,,10.0,,amplitude 0.10,0.02,per cent
+"layers of Ergun, drag, transverse",I,pore-throat,,10.0,,amplitude 0.10,1.438,per cent
+"layered-medium model, drag, transverse",I,pore-throat,,30.0,,amplitude 0.10,-0.229,per cent
+"layers of Ergun, drag, transverse",I,pore-throat,,30.0,,amplitude 0.10,2.567,per cent
+"layered-medium model, drag, transverse",I,pore-throat,,100.0,,amplitude 0.10,3.284,per cent
+"layers of Ergun, drag, transverse",I,pore-throat,,100.0,,amplitude 0.10,3.608,per cent
+"layered-medium model, drag, transverse",I,pore-throat,,300.0,,amplitude 0.10,-7.707,per cent
+"layers of Ergun, drag, transverse",I,pore-throat,,300.0,,amplitude 0.10,-10.444,per cent
+"layered-medium model, drag, transverse",I,pore-throat,,1000.0,,amplitude 0.10,9.373,per cent
+"layers of Ergun, drag, transverse",I,pore-throat,,1000.0,,amplitude 0.10,0.563,per cent
+"layered-medium model, drag, streamwise",V,pore-throat,,10.0,,amplitude 0.10,0.03,per cent
+"layers of Ergun, drag, streamwise",V,pore-throat,,10.0,,amplitude 0.10,-1.925,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",V,pore-throat,,10.0,,amplitude 0.10,-24.537,per cent
+"layered-medium model, drag, streamwise",V,pore-throat,,30.0,,amplitude 0.10,0.1,per cent
+"layers of Ergun, drag, streamwise",V,pore-throat,,30.0,,amplitude 0.10,-5.473,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",V,pore-throat,,30.0,,amplitude 0.10,-17.878,per cent
+"layered-medium model, drag, streamwise",V,pore-throat,,100.0,,amplitude 0.10,-0.537,per cent
+"layers of Ergun, drag, streamwise",V,pore-throat,,100.0,,amplitude 0.10,-13.585,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",V,pore-throat,,100.0,,amplitude 0.10,-10.672,per cent
+"layered-medium model, drag, streamwise",V,pore-throat,,300.0,,amplitude 0.10,-0.418,per cent
+"layers of Ergun, drag, streamwise",V,pore-throat,,300.0,,amplitude 0.10,-18.363,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",V,pore-throat,,300.0,,amplitude 0.10,-4.76,per cent
+"layered-medium model, drag, streamwise",V,pore-throat,,1000.0,,amplitude 0.10,-0.06,per cent
+"layers of Ergun, drag, streamwise",V,pore-throat,,1000.0,,amplitude 0.10,-18.302,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",V,pore-throat,,1000.0,,amplitude 0.10,-1.629,per cent
+"layered-medium model, drag, transverse",V,pore-throat,,10.0,,amplitude 0.10,-2.162,per cent
+"layers of Ergun, drag, transverse",V,pore-throat,,10.0,,amplitude 0.10,0.316,per cent
+"layered-medium model, drag, transverse",V,pore-throat,,30.0,,amplitude 0.10,-2.572,per cent
+"layers of Ergun, drag, transverse",V,pore-throat,,30.0,,amplitude 0.10,7.821,per cent
+"layered-medium model, drag, transverse",V,pore-throat,,100.0,,amplitude 0.10,-1.614,per cent
+"layers of Ergun, drag, transverse",V,pore-throat,,100.0,,amplitude 0.10,11.217,per cent
+"layered-medium model, drag, transverse",V,pore-throat,,300.0,,amplitude 0.10,-1.039,per cent
+"layers of Ergun, drag, transverse",V,pore-throat,,300.0,,amplitude 0.10,12.792,per cent
+"layered-medium model, drag, transverse",V,pore-throat,,1000.0,,amplitude 0.10,0.241,per cent
+"layers of Ergun, drag, transverse",V,pore-throat,,1000.0,,amplitude 0.10,11.322,per cent
+"layered-medium model, drag, streamwise",G,tortuous,,10.0,,half range,0.867,per cent
+"layers of Ergun, drag, streamwise",G,tortuous,,10.0,,half range,1.818,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",G,tortuous,,10.0,,half range,-38.33,per cent
+"layered-medium model, drag, streamwise",G,tortuous,,30.0,,half range,0.898,per cent
+"layers of Ergun, drag, streamwise",G,tortuous,,30.0,,half range,-1.693,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",G,tortuous,,30.0,,half range,-27.091,per cent
+"layered-medium model, drag, streamwise",G,tortuous,,100.0,,half range,-3.549,per cent
+"layers of Ergun, drag, streamwise",G,tortuous,,100.0,,half range,-13.388,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",G,tortuous,,100.0,,half range,-18.383,per cent
+"layered-medium model, drag, streamwise",G,tortuous,,300.0,,half range,1.031,per cent
+"layers of Ergun, drag, streamwise",G,tortuous,,300.0,,half range,-6.989,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",G,tortuous,,300.0,,half range,-5.658,per cent
+"layered-medium model, drag, streamwise",G,tortuous,,1000.0,,half range,1.678,per cent
+"layers of Ergun, drag, streamwise",G,tortuous,,1000.0,,half range,-8.921,per cent
+"layered-medium model, drag, transverse",G,tortuous,,10.0,,half range,-1.117,per cent
+"layers of Ergun, drag, transverse",G,tortuous,,10.0,,half range,0.771,per cent
+"layered-medium model, drag, transverse",G,tortuous,,30.0,,half range,1.071,per cent
+"layers of Ergun, drag, transverse",G,tortuous,,30.0,,half range,12.698,per cent
+"layered-medium model, drag, transverse",G,tortuous,,100.0,,half range,5.742,per cent
+"layers of Ergun, drag, transverse",G,tortuous,,100.0,,half range,17.353,per cent
+"layered-medium model, drag, transverse",G,tortuous,,300.0,,half range,6.168,per cent
+"layers of Ergun, drag, transverse",G,tortuous,,300.0,,half range,24.259,per cent
+"layered-medium model, drag, transverse",G,tortuous,,1000.0,,half range,0.0,per cent
+"layers of Ergun, drag, transverse",G,tortuous,,1000.0,,half range,17.091,per cent
+"layered-medium model, drag, streamwise",D,tortuous,,10.0,,half range,0.533,per cent
+"layers of Ergun, drag, streamwise",D,tortuous,,10.0,,half range,0.593,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",D,tortuous,,10.0,,half range,-40.575,per cent
+"layered-medium model, drag, streamwise",D,tortuous,,30.0,,half range,0.533,per cent
+"layers of Ergun, drag, streamwise",D,tortuous,,30.0,,half range,0.385,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",D,tortuous,,30.0,,half range,-34.664,per cent
+"layered-medium model, drag, streamwise",D,tortuous,,100.0,,half range,2.124,per cent
+"layers of Ergun, drag, streamwise",D,tortuous,,100.0,,half range,-0.352,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",D,tortuous,,100.0,,half range,-20.976,per cent
+"layered-medium model, drag, streamwise",D,tortuous,,300.0,,half range,0.04,per cent
+"layers of Ergun, drag, streamwise",D,tortuous,,300.0,,half range,-4.87,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",D,tortuous,,300.0,,half range,-10.604,per cent
+"layered-medium model, drag, streamwise",D,tortuous,,1000.0,,half range,2.627,per cent
+"layers of Ergun, drag, streamwise",D,tortuous,,1000.0,,half range,-10.699,per cent
+"layered-medium model, drag, transverse",D,tortuous,,10.0,,half range,-0.557,per cent
+"layers of Ergun, drag, transverse",D,tortuous,,10.0,,half range,0.897,per cent
+"layered-medium model, drag, transverse",D,tortuous,,30.0,,half range,-1.555,per cent
+"layers of Ergun, drag, transverse",D,tortuous,,30.0,,half range,-0.569,per cent
+"layered-medium model, drag, transverse",D,tortuous,,100.0,,half range,-0.951,per cent
+"layers of Ergun, drag, transverse",D,tortuous,,100.0,,half range,-2.79,per cent
+"layered-medium model, drag, transverse",D,tortuous,,300.0,,half range,1.812,per cent
+"layers of Ergun, drag, transverse",D,tortuous,,300.0,,half range,4.079,per cent
+"layered-medium model, drag, transverse",D,tortuous,,1000.0,,half range,-2.009,per cent
+"layers of Ergun, drag, transverse",D,tortuous,,1000.0,,half range,5.435,per cent
+"layered-medium model, drag, streamwise",S,tortuous,,10.0,,half range,0.614,per cent
+"layers of Ergun, drag, streamwise",S,tortuous,,10.0,,half range,0.303,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",S,tortuous,,10.0,,half range,-34.078,per cent
+"layered-medium model, drag, streamwise",S,tortuous,,30.0,,half range,0.553,per cent
+"layers of Ergun, drag, streamwise",S,tortuous,,30.0,,half range,-1.104,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",S,tortuous,,30.0,,half range,-29.392,per cent
+"layered-medium model, drag, streamwise",S,tortuous,,100.0,,half range,3.455,per cent
+"layers of Ergun, drag, streamwise",S,tortuous,,100.0,,half range,-2.687,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",S,tortuous,,100.0,,half range,-16.46,per cent
+"layered-medium model, drag, streamwise",S,tortuous,,300.0,,half range,9.087,per cent
+"layers of Ergun, drag, streamwise",S,tortuous,,300.0,,half range,4.118,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",S,tortuous,,300.0,,half range,-0.349,per cent
+"layered-medium model, drag, streamwise",S,tortuous,,1000.0,,half range,-14.141,per cent
+"layers of Ergun, drag, streamwise",S,tortuous,,1000.0,,half range,-24.292,per cent
+"layered-medium model, drag, transverse",S,tortuous,,10.0,,half range,-0.06,per cent
+"layers of Ergun, drag, transverse",S,tortuous,,10.0,,half range,0.909,per cent
+"layered-medium model, drag, transverse",S,tortuous,,30.0,,half range,0.14,per cent
+"layers of Ergun, drag, transverse",S,tortuous,,30.0,,half range,0.767,per cent
+"layered-medium model, drag, transverse",S,tortuous,,100.0,,half range,2.48,per cent
+"layers of Ergun, drag, transverse",S,tortuous,,100.0,,half range,-4.468,per cent
+"layered-medium model, drag, transverse",S,tortuous,,300.0,,half range,6.849,per cent
+"layers of Ergun, drag, transverse",S,tortuous,,300.0,,half range,8.526,per cent
+"layered-medium model, drag, transverse",S,tortuous,,1000.0,,half range,3.584,per cent
+"layers of Ergun, drag, transverse",S,tortuous,,1000.0,,half range,0.635,per cent
+"layered-medium model, drag, streamwise",P,pore-throat,,10.0,,half range,-3.772,per cent
+"layers of Ergun, drag, streamwise",P,pore-throat,,10.0,,half range,-8.675,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",P,pore-throat,,10.0,,half range,-29.609,per cent
+"layered-medium model, drag, streamwise",P,pore-throat,,30.0,,half range,-11.087,per cent
+"layers of Ergun, drag, streamwise",P,pore-throat,,30.0,,half range,-18.632,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",P,pore-throat,,30.0,,half range,-31.013,per cent
+"layered-medium model, drag, streamwise",P,pore-throat,,100.0,,half range,-25.395,per cent
+"layers of Ergun, drag, streamwise",P,pore-throat,,100.0,,half range,-42.725,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",P,pore-throat,,100.0,,half range,-37.489,per cent
+"layered-medium model, drag, streamwise",P,pore-throat,,300.0,,half range,-24.093,per cent
+"layers of Ergun, drag, streamwise",P,pore-throat,,300.0,,half range,-54.949,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",P,pore-throat,,300.0,,half range,-28.055,per cent
+"layered-medium model, drag, streamwise",P,pore-throat,,1000.0,,half range,6.022,per cent
+"layers of Ergun, drag, streamwise",P,pore-throat,,1000.0,,half range,-37.245,per cent
+"layered-medium model, drag, transverse",P,pore-throat,,10.0,,half range,-0.98,per cent
+"layers of Ergun, drag, transverse",P,pore-throat,,10.0,,half range,4.594,per cent
+"layered-medium model, drag, transverse",P,pore-throat,,30.0,,half range,-1.584,per cent
+"layers of Ergun, drag, transverse",P,pore-throat,,30.0,,half range,8.768,per cent
+"layered-medium model, drag, transverse",P,pore-throat,,100.0,,half range,-13.013,per cent
+"layers of Ergun, drag, transverse",P,pore-throat,,100.0,,half range,-14.669,per cent
+"layered-medium model, drag, transverse",P,pore-throat,,300.0,,half range,-0.17,per cent
+"layers of Ergun, drag, transverse",P,pore-throat,,300.0,,half range,-7.703,per cent
+"layered-medium model, drag, transverse",P,pore-throat,,1000.0,,half range,0.392,per cent
+"layers of Ergun, drag, transverse",P,pore-throat,,1000.0,,half range,9.245,per cent
+"layered-medium model, drag, streamwise",I,pore-throat,,10.0,,half range,-0.369,per cent
+"layers of Ergun, drag, streamwise",I,pore-throat,,10.0,,half range,-1.676,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",I,pore-throat,,10.0,,half range,-41.427,per cent
+"layered-medium model, drag, streamwise",I,pore-throat,,30.0,,half range,-3.874,per cent
+"layers of Ergun, drag, streamwise",I,pore-throat,,30.0,,half range,-6.259,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",I,pore-throat,,30.0,,half range,-40.498,per cent
+"layered-medium model, drag, streamwise",I,pore-throat,,100.0,,half range,-16.555,per cent
+"layers of Ergun, drag, streamwise",I,pore-throat,,100.0,,half range,-19.326,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",I,pore-throat,,100.0,,half range,-45.319,per cent
+"layered-medium model, drag, streamwise",I,pore-throat,,300.0,,half range,-30.114,per cent
+"layers of Ergun, drag, streamwise",I,pore-throat,,300.0,,half range,-46.007,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",I,pore-throat,,300.0,,half range,-44.315,per cent
+"layered-medium model, drag, streamwise",I,pore-throat,,1000.0,,half range,-6.437,per cent
+"layers of Ergun, drag, streamwise",I,pore-throat,,1000.0,,half range,-35.327,per cent
+"layered-medium model, drag, transverse",I,pore-throat,,10.0,,half range,-0.705,per cent
+"layers of Ergun, drag, transverse",I,pore-throat,,10.0,,half range,4.24,per cent
+"layered-medium model, drag, transverse",I,pore-throat,,30.0,,half range,-0.725,per cent
+"layers of Ergun, drag, transverse",I,pore-throat,,30.0,,half range,8.717,per cent
+"layered-medium model, drag, transverse",I,pore-throat,,100.0,,half range,10.059,per cent
+"layers of Ergun, drag, transverse",I,pore-throat,,100.0,,half range,12.696,per cent
+"layered-medium model, drag, transverse",I,pore-throat,,300.0,,half range,14.377,per cent
+"layers of Ergun, drag, transverse",I,pore-throat,,300.0,,half range,-12.342,per cent
+"layered-medium model, drag, transverse",I,pore-throat,,1000.0,,half range,7.77,per cent
+"layers of Ergun, drag, transverse",I,pore-throat,,1000.0,,half range,-6.481,per cent
+"layered-medium model, drag, streamwise",V,pore-throat,,10.0,,half range,4.33,per cent
+"layers of Ergun, drag, streamwise",V,pore-throat,,10.0,,half range,3.281,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",V,pore-throat,,10.0,,half range,-17.955,per cent
+"layered-medium model, drag, streamwise",V,pore-throat,,30.0,,half range,3.391,per cent
+"layers of Ergun, drag, streamwise",V,pore-throat,,30.0,,half range,0.659,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",V,pore-throat,,30.0,,half range,-12.273,per cent
+"layered-medium model, drag, streamwise",V,pore-throat,,100.0,,half range,-2.191,per cent
+"layers of Ergun, drag, streamwise",V,pore-throat,,100.0,,half range,-4.146,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",V,pore-throat,,100.0,,half range,-10.466,per cent
+"layered-medium model, drag, streamwise",V,pore-throat,,300.0,,half range,4.351,per cent
+"layers of Ergun, drag, streamwise",V,pore-throat,,300.0,,half range,-10.093,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",V,pore-throat,,300.0,,half range,0.991,per cent
+"layered-medium model, drag, streamwise",V,pore-throat,,1000.0,,half range,-14.545,per cent
+"layers of Ergun, drag, streamwise",V,pore-throat,,1000.0,,half range,-27.602,per cent
+"layered-medium model, drag, transverse",V,pore-throat,,10.0,,half range,2.764,per cent
+"layers of Ergun, drag, transverse",V,pore-throat,,10.0,,half range,2.925,per cent
+"layered-medium model, drag, transverse",V,pore-throat,,30.0,,half range,3.242,per cent
+"layers of Ergun, drag, transverse",V,pore-throat,,30.0,,half range,9.142,per cent
+"layered-medium model, drag, transverse",V,pore-throat,,100.0,,half range,4.921,per cent
+"layers of Ergun, drag, transverse",V,pore-throat,,100.0,,half range,16.012,per cent
+"layered-medium model, drag, transverse",V,pore-throat,,300.0,,half range,0.1,per cent
+"layers of Ergun, drag, transverse",V,pore-throat,,300.0,,half range,11.025,per cent
+"layered-medium model, drag, transverse",V,pore-throat,,1000.0,,half range,4.712,per cent
+"layers of Ergun, drag, transverse",V,pore-throat,,1000.0,,half range,11.003,per cent
+"layered-medium model, drag, streamwise",G,tortuous,,10.0,,full range,1.554,per cent
+"layers of Ergun, drag, streamwise",G,tortuous,,10.0,,full range,5.343,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",G,tortuous,,10.0,,full range,-81.934,per cent
+"layered-medium model, drag, streamwise",G,tortuous,,30.0,,full range,-0.754,per cent
+"layers of Ergun, drag, streamwise",G,tortuous,,30.0,,full range,-2.738,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",G,tortuous,,30.0,,full range,-55.379,per cent
+"layered-medium model, drag, streamwise",G,tortuous,,100.0,,full range,-10.45,per cent
+"layers of Ergun, drag, streamwise",G,tortuous,,100.0,,full range,-13.675,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",G,tortuous,,100.0,,full range,-37.996,per cent
+"layered-medium model, drag, streamwise",G,tortuous,,300.0,,full range,-0.398,per cent
+"layers of Ergun, drag, streamwise",G,tortuous,,300.0,,full range,-9.149,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",G,tortuous,,300.0,,full range,-12.141,per cent
+"layered-medium model, drag, transverse",G,tortuous,,10.0,,full range,-4.58,per cent
+"layers of Ergun, drag, transverse",G,tortuous,,10.0,,full range,10.588,per cent
+"layered-medium model, drag, transverse",G,tortuous,,30.0,,full range,-2.391,per cent
+"layers of Ergun, drag, transverse",G,tortuous,,30.0,,full range,43.17,per cent
+"layered-medium model, drag, transverse",G,tortuous,,100.0,,full range,6.781,per cent
+"layers of Ergun, drag, transverse",G,tortuous,,100.0,,full range,58.385,per cent
+"layered-medium model, drag, transverse",G,tortuous,,300.0,,full range,4.221,per cent
+"layers of Ergun, drag, transverse",G,tortuous,,300.0,,full range,81.467,per cent
+"layered-medium model, drag, transverse",G,tortuous,,1000.0,,full range,-1.681,per cent
+"layers of Ergun, drag, transverse",G,tortuous,,1000.0,,full range,86.253,per cent
+"layered-medium model, drag, streamwise",D,tortuous,,10.0,,full range,1.543,per cent
+"layers of Ergun, drag, streamwise",D,tortuous,,10.0,,full range,-2.327,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",D,tortuous,,10.0,,full range,-84.504,per cent
+"layered-medium model, drag, streamwise",D,tortuous,,30.0,,full range,4.102,per cent
+"layers of Ergun, drag, streamwise",D,tortuous,,30.0,,full range,-13.947,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",D,tortuous,,30.0,,full range,-60.348,per cent
+"layered-medium model, drag, streamwise",D,tortuous,,100.0,,full range,13.766,per cent
+"layers of Ergun, drag, streamwise",D,tortuous,,100.0,,full range,-31.365,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",D,tortuous,,100.0,,full range,-19.727,per cent
+"layered-medium model, drag, streamwise",D,tortuous,,300.0,,full range,5.241,per cent
+"layers of Ergun, drag, streamwise",D,tortuous,,300.0,,full range,-39.265,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",D,tortuous,,300.0,,full range,-8.914,per cent
+"layered-medium model, drag, transverse",D,tortuous,,10.0,,full range,-2.239,per cent
+"layers of Ergun, drag, transverse",D,tortuous,,10.0,,full range,1.483,per cent
+"layered-medium model, drag, transverse",D,tortuous,,30.0,,full range,-2.306,per cent
+"layers of Ergun, drag, transverse",D,tortuous,,30.0,,full range,1.795,per cent
+"layered-medium model, drag, transverse",D,tortuous,,100.0,,full range,-0.567,per cent
+"layers of Ergun, drag, transverse",D,tortuous,,100.0,,full range,7.519,per cent
+"layered-medium model, drag, transverse",D,tortuous,,300.0,,full range,-2.248,per cent
+"layers of Ergun, drag, transverse",D,tortuous,,300.0,,full range,18.629,per cent
+"layered-medium model, drag, transverse",D,tortuous,,1000.0,,full range,-3.707,per cent
+"layers of Ergun, drag, transverse",D,tortuous,,1000.0,,full range,33.996,per cent
+"layered-medium model, drag, streamwise",S,tortuous,,10.0,,full range,1.989,per cent
+"layers of Ergun, drag, streamwise",S,tortuous,,10.0,,full range,-0.927,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",S,tortuous,,10.0,,full range,-81.509,per cent
+"layered-medium model, drag, streamwise",S,tortuous,,30.0,,full range,2.249,per cent
+"layers of Ergun, drag, streamwise",S,tortuous,,30.0,,full range,-11.727,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",S,tortuous,,30.0,,full range,-63.19,per cent
+"layered-medium model, drag, streamwise",S,tortuous,,100.0,,full range,5.82,per cent
+"layers of Ergun, drag, streamwise",S,tortuous,,100.0,,full range,-27.63,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",S,tortuous,,100.0,,full range,-30.762,per cent
+"layered-medium model, drag, streamwise",S,tortuous,,300.0,,full range,5.932,per cent
+"layers of Ergun, drag, streamwise",S,tortuous,,300.0,,full range,-32.139,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",S,tortuous,,300.0,,full range,-9.386,per cent
+"layered-medium model, drag, transverse",S,tortuous,,10.0,,full range,-0.872,per cent
+"layers of Ergun, drag, transverse",S,tortuous,,10.0,,full range,2.991,per cent
+"layered-medium model, drag, transverse",S,tortuous,,30.0,,full range,-1.186,per cent
+"layers of Ergun, drag, transverse",S,tortuous,,30.0,,full range,4.47,per cent
+"layered-medium model, drag, transverse",S,tortuous,,100.0,,full range,1.895,per cent
+"layers of Ergun, drag, transverse",S,tortuous,,100.0,,full range,8.161,per cent
+"layered-medium model, drag, transverse",S,tortuous,,300.0,,full range,7.135,per cent
+"layers of Ergun, drag, transverse",S,tortuous,,300.0,,full range,35.585,per cent
+"layered-medium model, drag, transverse",S,tortuous,,1000.0,,full range,2.987,per cent
+"layers of Ergun, drag, transverse",S,tortuous,,1000.0,,full range,24.201,per cent
+"layered-medium model, drag, streamwise",P,pore-throat,,10.0,,full range,-50.127,per cent
+"layers of Ergun, drag, streamwise",P,pore-throat,,10.0,,full range,-67.709,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",P,pore-throat,,10.0,,full range,-76.704,per cent
+"layered-medium model, drag, streamwise",P,pore-throat,,30.0,,full range,-65.992,per cent
+"layers of Ergun, drag, streamwise",P,pore-throat,,30.0,,full range,-82.347,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",P,pore-throat,,30.0,,full range,-79.623,per cent
+"layered-medium model, drag, streamwise",P,pore-throat,,100.0,,full range,-64.432,per cent
+"layers of Ergun, drag, streamwise",P,pore-throat,,100.0,,full range,-93.873,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",P,pore-throat,,100.0,,full range,-69.031,per cent
+"layered-medium model, drag, streamwise",P,pore-throat,,300.0,,full range,-62.825,per cent
+"layers of Ergun, drag, streamwise",P,pore-throat,,300.0,,full range,-96.282,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",P,pore-throat,,300.0,,full range,-64.074,per cent
+"layered-medium model, drag, transverse",P,pore-throat,,10.0,,full range,-2.591,per cent
+"layers of Ergun, drag, transverse",P,pore-throat,,10.0,,full range,14.227,per cent
+"layered-medium model, drag, transverse",P,pore-throat,,30.0,,full range,6.633,per cent
+"layers of Ergun, drag, transverse",P,pore-throat,,30.0,,full range,31.834,per cent
+"layered-medium model, drag, transverse",P,pore-throat,,100.0,,full range,2.923,per cent
+"layers of Ergun, drag, transverse",P,pore-throat,,100.0,,full range,-5.518,per cent
+"layered-medium model, drag, transverse",P,pore-throat,,300.0,,full range,-6.183,per cent
+"layers of Ergun, drag, transverse",P,pore-throat,,300.0,,full range,-17.7,per cent
+"layered-medium model, drag, transverse",P,pore-throat,,1000.0,,full range,7.77,per cent
+"layers of Ergun, drag, transverse",P,pore-throat,,1000.0,,full range,27.007,per cent
+"layered-medium model, drag, streamwise",I,pore-throat,,10.0,,full range,6.701,per cent
+"layers of Ergun, drag, streamwise",I,pore-throat,,10.0,,full range,-12.402,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",I,pore-throat,,10.0,,full range,-73.367,per cent
+"layered-medium model, drag, streamwise",I,pore-throat,,30.0,,full range,-13.255,per cent
+"layers of Ergun, drag, streamwise",I,pore-throat,,30.0,,full range,-38.504,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",I,pore-throat,,30.0,,full range,-66.325,per cent
+"layered-medium model, drag, streamwise",I,pore-throat,,100.0,,full range,-7.046,per cent
+"layers of Ergun, drag, streamwise",I,pore-throat,,100.0,,full range,-67.349,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",I,pore-throat,,100.0,,full range,-33.12,per cent
+"layered-medium model, drag, streamwise",I,pore-throat,,300.0,,full range,11.21,per cent
+"layers of Ergun, drag, streamwise",I,pore-throat,,300.0,,full range,-84.166,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",I,pore-throat,,300.0,,full range,1.568,per cent
+"layered-medium model, drag, transverse",I,pore-throat,,10.0,,full range,-2.62,per cent
+"layers of Ergun, drag, transverse",I,pore-throat,,10.0,,full range,12.907,per cent
+"layered-medium model, drag, transverse",I,pore-throat,,30.0,,full range,-2.809,per cent
+"layers of Ergun, drag, transverse",I,pore-throat,,30.0,,full range,28.27,per cent
+"layered-medium model, drag, transverse",I,pore-throat,,100.0,,full range,-5.865,per cent
+"layers of Ergun, drag, transverse",I,pore-throat,,100.0,,full range,8.622,per cent
+"layered-medium model, drag, transverse",I,pore-throat,,300.0,,full range,3.724,per cent
+"layers of Ergun, drag, transverse",I,pore-throat,,300.0,,full range,-19.857,per cent
+"layered-medium model, drag, transverse",I,pore-throat,,1000.0,,full range,3.983,per cent
+"layers of Ergun, drag, transverse",I,pore-throat,,1000.0,,full range,2.541,per cent
+"layered-medium model, drag, streamwise",V,pore-throat,,10.0,,full range,-14.814,per cent
+"layers of Ergun, drag, streamwise",V,pore-throat,,10.0,,full range,-18.351,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",V,pore-throat,,10.0,,full range,-66.922,per cent
+"layered-medium model, drag, streamwise",V,pore-throat,,30.0,,full range,-16.458,per cent
+"layers of Ergun, drag, streamwise",V,pore-throat,,30.0,,full range,-26.502,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",V,pore-throat,,30.0,,full range,-51.412,per cent
+"layered-medium model, drag, streamwise",V,pore-throat,,100.0,,full range,-24.035,per cent
+"layers of Ergun, drag, streamwise",V,pore-throat,,100.0,,full range,-42.628,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",V,pore-throat,,100.0,,full range,-40.193,per cent
+"layered-medium model, drag, streamwise",V,pore-throat,,300.0,,full range,-13.24,per cent
+"layers of Ergun, drag, streamwise",V,pore-throat,,300.0,,full range,-43.808,per cent
+"Zhang 2025, mean K and F/sqrt(K), drag, streamwise",V,pore-throat,,300.0,,full range,-20.554,per cent
+"layered-medium model, drag, transverse",V,pore-throat,,10.0,,full range,-7.149,per cent
+"layers of Ergun, drag, transverse",V,pore-throat,,10.0,,full range,-1.397,per cent
+"layered-medium model, drag, transverse",V,pore-throat,,30.0,,full range,-8.417,per cent
+"layers of Ergun, drag, transverse",V,pore-throat,,30.0,,full range,15.509,per cent
+"layered-medium model, drag, transverse",V,pore-throat,,100.0,,full range,-10.201,per cent
+"layers of Ergun, drag, transverse",V,pore-throat,,100.0,,full range,29.203,per cent
+"layered-medium model, drag, transverse",V,pore-throat,,300.0,,full range,-10.786,per cent
+"layers of Ergun, drag, transverse",V,pore-throat,,300.0,,full range,33.652,per cent
+"layered-medium model, drag, transverse",V,pore-throat,,1000.0,,full range,-5.536,per cent
+"layers of Ergun, drag, transverse",V,pore-throat,,1000.0,,full range,32.669,per cent
+"layered-medium model, drag, oblique",D,tortuous,,10.0,gdir_D_p27_negative,,0.886,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,10.0,gdir_D_p27_negative,,0.759,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,10.0,gdir_D_p27_negative,,3.559,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,10.0,gdir_D_p27_negative,,10.043,per cent
+"layered-medium model, drag, oblique",D,tortuous,,30.0,gdir_D_p27_negative,,1.042,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,30.0,gdir_D_p27_negative,,0.534,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,30.0,gdir_D_p27_negative,,5.708,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,30.0,gdir_D_p27_negative,,20.724,per cent
+"layered-medium model, drag, oblique",D,tortuous,,100.0,gdir_D_p27_negative,,4.167,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,100.0,gdir_D_p27_negative,,0.245,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,100.0,gdir_D_p27_negative,,6.898,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,100.0,gdir_D_p27_negative,,34.054,per cent
+"layered-medium model, drag, oblique",D,tortuous,,300.0,gdir_D_p27_negative,,-9.954,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,300.0,gdir_D_p27_negative,,1.399,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,300.0,gdir_D_p27_negative,,9.285,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,300.0,gdir_D_p27_negative,,20.172,per cent
+"layered-medium model, drag, oblique",D,tortuous,,10.0,gdir_D_p27_positive,,0.925,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,10.0,gdir_D_p27_positive,,0.753,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,10.0,gdir_D_p27_positive,,3.553,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,10.0,gdir_D_p27_positive,,10.085,per cent
+"layered-medium model, drag, oblique",D,tortuous,,30.0,gdir_D_p27_positive,,0.373,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,30.0,gdir_D_p27_positive,,0.701,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,30.0,gdir_D_p27_positive,,5.876,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,30.0,gdir_D_p27_positive,,19.925,per cent
+"layered-medium model, drag, oblique",D,tortuous,,100.0,gdir_D_p27_positive,,0.833,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,100.0,gdir_D_p27_positive,,0.186,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,100.0,gdir_D_p27_positive,,7.341,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,100.0,gdir_D_p27_positive,,29.77,per cent
+"layered-medium model, drag, oblique",D,tortuous,,300.0,gdir_D_p27_positive,,-8.003,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,300.0,gdir_D_p27_positive,,1.449,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,300.0,gdir_D_p27_positive,,9.341,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,300.0,gdir_D_p27_positive,,22.833,per cent
+"layered-medium model, drag, oblique",D,tortuous,,10.0,gdir_D_p45_negative,,0.698,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,10.0,gdir_D_p45_negative,,0.441,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,10.0,gdir_D_p45_negative,,0.021,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,10.0,gdir_D_p45_negative,,10.085,per cent
+"layered-medium model, drag, oblique",D,tortuous,,30.0,gdir_D_p45_negative,,5.424,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,30.0,gdir_D_p45_negative,,0.284,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,30.0,gdir_D_p45_negative,,0.892,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,30.0,gdir_D_p45_negative,,29.365,per cent
+"layered-medium model, drag, oblique",D,tortuous,,100.0,gdir_D_p45_negative,,23.076,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,100.0,gdir_D_p45_negative,,2.763,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,100.0,gdir_D_p45_negative,,1.41,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,100.0,gdir_D_p45_negative,,56.859,per cent
+"layered-medium model, drag, oblique",D,tortuous,,300.0,gdir_D_p45_negative,,14.168,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,300.0,gdir_D_p45_negative,,2.571,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,300.0,gdir_D_p45_negative,,2.919,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,300.0,gdir_D_p45_negative,,54.479,per cent
+"layered-medium model, drag, oblique",D,tortuous,,10.0,gdir_D_p45_positive,,0.703,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,10.0,gdir_D_p45_positive,,0.436,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,10.0,gdir_D_p45_positive,,0.026,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,10.0,gdir_D_p45_positive,,10.09,per cent
+"layered-medium model, drag, oblique",D,tortuous,,30.0,gdir_D_p45_positive,,5.239,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,30.0,gdir_D_p45_positive,,0.252,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,30.0,gdir_D_p45_positive,,0.923,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,30.0,gdir_D_p45_positive,,29.137,per cent
+"layered-medium model, drag, oblique",D,tortuous,,100.0,gdir_D_p45_positive,,21.841,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,100.0,gdir_D_p45_positive,,2.562,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,100.0,gdir_D_p45_positive,,1.609,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,100.0,gdir_D_p45_positive,,55.284,per cent
+"layered-medium model, drag, oblique",D,tortuous,,300.0,gdir_D_p45_positive,,12.581,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,300.0,gdir_D_p45_positive,,2.696,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,300.0,gdir_D_p45_positive,,2.79,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,300.0,gdir_D_p45_positive,,52.191,per cent
+"layered-medium model, drag, oblique",D,tortuous,,10.0,gdir_D_p63_negative,,0.616,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,10.0,gdir_D_p63_negative,,0.44,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,10.0,gdir_D_p63_negative,,1.249,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,10.0,gdir_D_p63_negative,,10.341,per cent
+"layered-medium model, drag, oblique",D,tortuous,,30.0,gdir_D_p63_negative,,-1.482,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,30.0,gdir_D_p63_negative,,0.75,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,30.0,gdir_D_p63_negative,,2.773,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,30.0,gdir_D_p63_negative,,16.339,per cent
+"layered-medium model, drag, oblique",D,tortuous,,100.0,gdir_D_p63_negative,,-6.75,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,100.0,gdir_D_p63_negative,,0.375,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,100.0,gdir_D_p63_negative,,4.493,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,100.0,gdir_D_p63_negative,,21.446,per cent
+"layered-medium model, drag, oblique",D,tortuous,,300.0,gdir_D_p63_negative,,-10.076,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,300.0,gdir_D_p63_negative,,0.018,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,300.0,gdir_D_p63_negative,,5.274,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,300.0,gdir_D_p63_negative,,29.669,per cent
+"layered-medium model, drag, oblique",D,tortuous,,10.0,gdir_D_p63_positive,,0.539,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,10.0,gdir_D_p63_positive,,0.446,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,10.0,gdir_D_p63_positive,,1.255,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,10.0,gdir_D_p63_positive,,10.257,per cent
+"layered-medium model, drag, oblique",D,tortuous,,30.0,gdir_D_p63_positive,,-1.476,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,30.0,gdir_D_p63_positive,,0.789,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,30.0,gdir_D_p63_positive,,2.812,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,30.0,gdir_D_p63_positive,,16.345,per cent
+"layered-medium model, drag, oblique",D,tortuous,,100.0,gdir_D_p63_positive,,-1.409,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,100.0,gdir_D_p63_positive,,0.585,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,100.0,gdir_D_p63_positive,,4.702,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,100.0,gdir_D_p63_positive,,28.392,per cent
+"layered-medium model, drag, oblique",D,tortuous,,300.0,gdir_D_p63_positive,,-2.014,per cent
+"layered-medium model, deflection, oblique",D,tortuous,,300.0,gdir_D_p63_positive,,0.597,degrees
+"Darcy law of layered media, deflection, oblique",D,tortuous,,300.0,gdir_D_p63_positive,,4.655,degrees
+"layers of Ergun, drag, oblique",D,tortuous,,300.0,gdir_D_p63_positive,,41.233,per cent
+"layered-medium model, drag, oblique",G,tortuous,,10.0,gdir_G_111_negative,,7.849,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,10.0,gdir_G_111_negative,,0.248,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,10.0,gdir_G_111_negative,,3.056,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,10.0,gdir_G_111_negative,,5.243,per cent
+"layered-medium model, drag, oblique",G,tortuous,,30.0,gdir_G_111_negative,,9.259,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,30.0,gdir_G_111_negative,,0.362,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,30.0,gdir_G_111_negative,,5.325,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,30.0,gdir_G_111_negative,,10.702,per cent
+"layered-medium model, drag, oblique",G,tortuous,,100.0,gdir_G_111_negative,,1.696,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,100.0,gdir_G_111_negative,,1.386,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,100.0,gdir_G_111_negative,,6.003,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,100.0,gdir_G_111_negative,,15.898,per cent
+"layered-medium model, drag, oblique",G,tortuous,,10.0,gdir_G_111_positive,,7.967,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,10.0,gdir_G_111_positive,,0.261,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,10.0,gdir_G_111_positive,,3.043,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,10.0,gdir_G_111_positive,,5.358,per cent
+"layered-medium model, drag, oblique",G,tortuous,,30.0,gdir_G_111_positive,,8.908,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,30.0,gdir_G_111_positive,,0.174,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,30.0,gdir_G_111_positive,,5.861,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,30.0,gdir_G_111_positive,,10.346,per cent
+"layered-medium model, drag, oblique",G,tortuous,,100.0,gdir_G_111_positive,,1.848,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,100.0,gdir_G_111_positive,,0.876,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,100.0,gdir_G_111_positive,,6.513,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,100.0,gdir_G_111_positive,,16.063,per cent
+"layered-medium model, drag, oblique",G,tortuous,,10.0,gdir_G_p27_negative,,3.269,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,10.0,gdir_G_p27_negative,,0.208,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,10.0,gdir_G_p27_negative,,5.376,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,10.0,gdir_G_p27_negative,,6.834,per cent
+"layered-medium model, drag, oblique",G,tortuous,,30.0,gdir_G_p27_negative,,0.312,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,30.0,gdir_G_p27_negative,,0.459,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,30.0,gdir_G_p27_negative,,8.428,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,30.0,gdir_G_p27_negative,,7.852,per cent
+"layered-medium model, drag, oblique",G,tortuous,,100.0,gdir_G_p27_negative,,-4.446,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,100.0,gdir_G_p27_negative,,0.642,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,100.0,gdir_G_p27_negative,,8.485,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,100.0,gdir_G_p27_negative,,11.237,per cent
+"layered-medium model, drag, oblique",G,tortuous,,300.0,gdir_G_p27_negative,,-9.969,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,300.0,gdir_G_p27_negative,,0.984,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,300.0,gdir_G_p27_negative,,8.664,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,300.0,gdir_G_p27_negative,,14.712,per cent
+"layered-medium model, drag, oblique",G,tortuous,,10.0,gdir_G_p27_positive,,3.355,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,10.0,gdir_G_p27_positive,,0.222,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,10.0,gdir_G_p27_positive,,5.362,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,10.0,gdir_G_p27_positive,,6.923,per cent
+"layered-medium model, drag, oblique",G,tortuous,,30.0,gdir_G_p27_positive,,1.362,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,30.0,gdir_G_p27_positive,,0.578,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,30.0,gdir_G_p27_positive,,8.309,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,30.0,gdir_G_p27_positive,,8.98,per cent
+"layered-medium model, drag, oblique",G,tortuous,,100.0,gdir_G_p27_positive,,-3.543,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,100.0,gdir_G_p27_positive,,0.165,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,100.0,gdir_G_p27_positive,,8.96,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,100.0,gdir_G_p27_positive,,12.225,per cent
+"layered-medium model, drag, oblique",G,tortuous,,300.0,gdir_G_p27_positive,,-8.451,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,300.0,gdir_G_p27_positive,,0.231,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,300.0,gdir_G_p27_positive,,9.418,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,300.0,gdir_G_p27_positive,,16.675,per cent
+"layered-medium model, drag, oblique",G,tortuous,,10.0,gdir_G_p45_negative,,3.236,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,10.0,gdir_G_p45_negative,,0.091,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,10.0,gdir_G_p45_negative,,3.631,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,10.0,gdir_G_p45_negative,,2.989,per cent
+"layered-medium model, drag, oblique",G,tortuous,,30.0,gdir_G_p45_negative,,2.626,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,30.0,gdir_G_p45_negative,,0.168,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,30.0,gdir_G_p45_negative,,6.21,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,30.0,gdir_G_p45_negative,,7.249,per cent
+"layered-medium model, drag, oblique",G,tortuous,,100.0,gdir_G_p45_negative,,-4.334,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,100.0,gdir_G_p45_negative,,0.019,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,100.0,gdir_G_p45_negative,,7.904,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,100.0,gdir_G_p45_negative,,10.879,per cent
+"layered-medium model, drag, oblique",G,tortuous,,300.0,gdir_G_p45_negative,,-12.701,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,300.0,gdir_G_p45_negative,,1.15,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,300.0,gdir_G_p45_negative,,9.484,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,300.0,gdir_G_p45_negative,,12.463,per cent
+"layered-medium model, drag, oblique",G,tortuous,,10.0,gdir_G_p45_positive,,3.306,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,10.0,gdir_G_p45_positive,,0.097,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,10.0,gdir_G_p45_positive,,3.636,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,10.0,gdir_G_p45_positive,,3.059,per cent
+"layered-medium model, drag, oblique",G,tortuous,,30.0,gdir_G_p45_positive,,2.472,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,30.0,gdir_G_p45_positive,,0.214,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,30.0,gdir_G_p45_positive,,6.164,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,30.0,gdir_G_p45_positive,,7.088,per cent
+"layered-medium model, drag, oblique",G,tortuous,,100.0,gdir_G_p45_positive,,-5.664,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,100.0,gdir_G_p45_positive,,0.059,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,100.0,gdir_G_p45_positive,,7.827,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,100.0,gdir_G_p45_positive,,9.341,per cent
+"layered-medium model, drag, oblique",G,tortuous,,300.0,gdir_G_p45_positive,,-10.125,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,300.0,gdir_G_p45_positive,,0.094,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,300.0,gdir_G_p45_positive,,8.24,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,300.0,gdir_G_p45_positive,,15.776,per cent
+"layered-medium model, drag, oblique",G,tortuous,,10.0,gdir_G_p63_negative,,3.137,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,10.0,gdir_G_p63_negative,,0.128,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,10.0,gdir_G_p63_negative,,1.788,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,10.0,gdir_G_p63_negative,,6.715,per cent
+"layered-medium model, drag, oblique",G,tortuous,,30.0,gdir_G_p63_negative,,2.043,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,30.0,gdir_G_p63_negative,,0.427,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,30.0,gdir_G_p63_negative,,3.814,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,30.0,gdir_G_p63_negative,,11.263,per cent
+"layered-medium model, drag, oblique",G,tortuous,,100.0,gdir_G_p63_negative,,-2.424,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,100.0,gdir_G_p63_negative,,0.672,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,100.0,gdir_G_p63_negative,,5.706,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,100.0,gdir_G_p63_negative,,21.546,per cent
+"layered-medium model, drag, oblique",G,tortuous,,300.0,gdir_G_p63_negative,,-5.56,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,300.0,gdir_G_p63_negative,,1.15,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,300.0,gdir_G_p63_negative,,6.84,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,300.0,gdir_G_p63_negative,,31.356,per cent
+"layered-medium model, drag, oblique",G,tortuous,,10.0,gdir_G_p63_positive,,3.25,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,10.0,gdir_G_p63_positive,,0.132,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,10.0,gdir_G_p63_positive,,1.792,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,10.0,gdir_G_p63_positive,,6.832,per cent
+"layered-medium model, drag, oblique",G,tortuous,,30.0,gdir_G_p63_positive,,2.001,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,30.0,gdir_G_p63_positive,,0.529,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,30.0,gdir_G_p63_positive,,3.916,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,30.0,gdir_G_p63_positive,,11.217,per cent
+"layered-medium model, drag, oblique",G,tortuous,,100.0,gdir_G_p63_positive,,-1.89,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,100.0,gdir_G_p63_positive,,0.759,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,100.0,gdir_G_p63_positive,,5.793,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,100.0,gdir_G_p63_positive,,22.212,per cent
+"layered-medium model, drag, oblique",G,tortuous,,300.0,gdir_G_p63_positive,,-6.21,per cent
+"layered-medium model, deflection, oblique",G,tortuous,,300.0,gdir_G_p63_positive,,1.057,degrees
+"Darcy law of layered media, deflection, oblique",G,tortuous,,300.0,gdir_G_p63_positive,,6.747,degrees
+"layers of Ergun, drag, oblique",G,tortuous,,300.0,gdir_G_p63_positive,,30.473,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,10.0,gdir_I_p27_negative,,3.096,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,10.0,gdir_I_p27_negative,,0.918,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,10.0,gdir_I_p27_negative,,4.238,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,10.0,gdir_I_p27_negative,,5.499,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,30.0,gdir_I_p27_negative,,3.453,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,30.0,gdir_I_p27_negative,,0.789,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,30.0,gdir_I_p27_negative,,8.15,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,30.0,gdir_I_p27_negative,,-0.359,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,100.0,gdir_I_p27_negative,,-7.308,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,100.0,gdir_I_p27_negative,,2.038,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,100.0,gdir_I_p27_negative,,10.419,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,100.0,gdir_I_p27_negative,,-8.028,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,300.0,gdir_I_p27_negative,,-11.227,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,300.0,gdir_I_p27_negative,,2.442,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,300.0,gdir_I_p27_negative,,10.198,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,300.0,gdir_I_p27_negative,,-7.12,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,10.0,gdir_I_p27_positive,,3.268,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,10.0,gdir_I_p27_positive,,0.983,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,10.0,gdir_I_p27_positive,,4.174,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,10.0,gdir_I_p27_positive,,5.675,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,30.0,gdir_I_p27_positive,,4.963,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,30.0,gdir_I_p27_positive,,1.198,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,30.0,gdir_I_p27_positive,,7.741,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,30.0,gdir_I_p27_positive,,1.095,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,100.0,gdir_I_p27_positive,,-4.069,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,100.0,gdir_I_p27_positive,,2.581,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,100.0,gdir_I_p27_positive,,9.873,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,100.0,gdir_I_p27_positive,,-4.835,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,300.0,gdir_I_p27_positive,,-9.939,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,300.0,gdir_I_p27_positive,,2.603,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,300.0,gdir_I_p27_positive,,10.039,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,300.0,gdir_I_p27_positive,,-5.774,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,10.0,gdir_I_p45_negative,,3.852,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,10.0,gdir_I_p45_negative,,0.086,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,10.0,gdir_I_p45_negative,,4.554,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,10.0,gdir_I_p45_negative,,4.251,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,30.0,gdir_I_p45_negative,,6.211,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,30.0,gdir_I_p45_negative,,0.575,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,30.0,gdir_I_p45_negative,,8.093,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,30.0,gdir_I_p45_negative,,2.444,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,100.0,gdir_I_p45_negative,,4.324,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,100.0,gdir_I_p45_negative,,1.12,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,100.0,gdir_I_p45_negative,,11.226,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,100.0,gdir_I_p45_negative,,5.986,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,300.0,gdir_I_p45_negative,,0.637,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,300.0,gdir_I_p45_negative,,0.134,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,300.0,gdir_I_p45_negative,,11.272,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,300.0,gdir_I_p45_negative,,12.344,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,10.0,gdir_I_p45_positive,,3.832,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,10.0,gdir_I_p45_positive,,0.131,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,10.0,gdir_I_p45_positive,,4.509,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,10.0,gdir_I_p45_positive,,4.23,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,30.0,gdir_I_p45_positive,,6.304,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,30.0,gdir_I_p45_positive,,0.693,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,30.0,gdir_I_p45_positive,,8.212,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,30.0,gdir_I_p45_positive,,2.533,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,100.0,gdir_I_p45_positive,,1.555,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,100.0,gdir_I_p45_positive,,1.772,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,100.0,gdir_I_p45_positive,,11.877,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,100.0,gdir_I_p45_positive,,3.173,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,300.0,gdir_I_p45_positive,,-1.097,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,300.0,gdir_I_p45_positive,,1.367,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,300.0,gdir_I_p45_positive,,12.773,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,300.0,gdir_I_p45_positive,,10.428,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,10.0,gdir_I_p63_negative,,4.263,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,10.0,gdir_I_p63_negative,,0.038,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,10.0,gdir_I_p63_negative,,1.372,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,10.0,gdir_I_p63_negative,,8.163,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,30.0,gdir_I_p63_negative,,3.947,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,30.0,gdir_I_p63_negative,,0.417,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,30.0,gdir_I_p63_negative,,3.487,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,30.0,gdir_I_p63_negative,,7.696,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,100.0,gdir_I_p63_negative,,-4.872,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,100.0,gdir_I_p63_negative,,1.702,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,100.0,gdir_I_p63_negative,,6.327,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,100.0,gdir_I_p63_negative,,12.006,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,300.0,gdir_I_p63_negative,,-9.966,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,300.0,gdir_I_p63_negative,,0.643,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,300.0,gdir_I_p63_negative,,6.786,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,300.0,gdir_I_p63_negative,,23.693,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,10.0,gdir_I_p63_positive,,4.039,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,10.0,gdir_I_p63_positive,,0.034,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,10.0,gdir_I_p63_positive,,1.375,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,10.0,gdir_I_p63_positive,,7.93,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,30.0,gdir_I_p63_positive,,3.156,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,30.0,gdir_I_p63_positive,,0.473,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,30.0,gdir_I_p63_positive,,3.542,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,30.0,gdir_I_p63_positive,,6.876,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,100.0,gdir_I_p63_positive,,-6.388,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,100.0,gdir_I_p63_positive,,1.838,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,100.0,gdir_I_p63_positive,,6.465,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,100.0,gdir_I_p63_positive,,10.232,per cent
+"layered-medium model, drag, oblique",I,pore-throat,,300.0,gdir_I_p63_positive,,-11.286,per cent
+"layered-medium model, deflection, oblique",I,pore-throat,,300.0,gdir_I_p63_positive,,1.265,degrees
+"Darcy law of layered media, deflection, oblique",I,pore-throat,,300.0,gdir_I_p63_positive,,7.408,degrees
+"layers of Ergun, drag, oblique",I,pore-throat,,300.0,gdir_I_p63_positive,,21.883,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,10.0,gdir_P_111_negative,,2.44,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,10.0,gdir_P_111_negative,,0.387,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,10.0,gdir_P_111_negative,,2.538,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,10.0,gdir_P_111_negative,,-2.435,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,30.0,gdir_P_111_negative,,6.219,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,30.0,gdir_P_111_negative,,1.518,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,30.0,gdir_P_111_negative,,6.048,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,30.0,gdir_P_111_negative,,-6.589,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,100.0,gdir_P_111_negative,,-0.619,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,100.0,gdir_P_111_negative,,2.1,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,100.0,gdir_P_111_negative,,6.716,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,100.0,gdir_P_111_negative,,-9.19,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,10.0,gdir_P_111_positive,,1.969,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,10.0,gdir_P_111_positive,,0.31,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,10.0,gdir_P_111_positive,,2.615,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,10.0,gdir_P_111_positive,,-2.883,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,30.0,gdir_P_111_positive,,6.369,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,30.0,gdir_P_111_positive,,1.014,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,30.0,gdir_P_111_positive,,5.544,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,30.0,gdir_P_111_positive,,-6.458,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,100.0,gdir_P_111_positive,,-2.8,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,100.0,gdir_P_111_positive,,0.054,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,100.0,gdir_P_111_positive,,4.564,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,100.0,gdir_P_111_positive,,-11.264,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,10.0,gdir_P_p27_negative,,2.917,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,10.0,gdir_P_p27_negative,,1.544,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,10.0,gdir_P_p27_negative,,8.463,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,10.0,gdir_P_p27_negative,,14.438,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,30.0,gdir_P_p27_negative,,12.577,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,30.0,gdir_P_p27_negative,,1.369,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,30.0,gdir_P_p27_negative,,8.203,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,30.0,gdir_P_p27_negative,,8.291,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,100.0,gdir_P_p27_negative,,-1.349,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,100.0,gdir_P_p27_negative,,2.635,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,100.0,gdir_P_p27_negative,,8.036,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,100.0,gdir_P_p27_negative,,-8.64,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,300.0,gdir_P_p27_negative,,-4.055,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,300.0,gdir_P_p27_negative,,2.589,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,300.0,gdir_P_p27_negative,,7.421,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,300.0,gdir_P_p27_negative,,-15.325,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,10.0,gdir_P_p27_positive,,3.46,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,10.0,gdir_P_p27_positive,,1.69,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,10.0,gdir_P_p27_positive,,8.317,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,10.0,gdir_P_p27_positive,,15.041,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,30.0,gdir_P_p27_positive,,14.775,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,30.0,gdir_P_p27_positive,,1.156,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,30.0,gdir_P_p27_positive,,8.416,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,30.0,gdir_P_p27_positive,,10.405,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,100.0,gdir_P_p27_positive,,4.208,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,100.0,gdir_P_p27_positive,,2.699,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,100.0,gdir_P_p27_positive,,7.97,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,100.0,gdir_P_p27_positive,,-3.481,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,300.0,gdir_P_p27_positive,,0.195,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,300.0,gdir_P_p27_positive,,2.7,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,300.0,gdir_P_p27_positive,,7.31,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,300.0,gdir_P_p27_positive,,-11.56,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,10.0,gdir_P_p45_negative,,3.322,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,10.0,gdir_P_p45_negative,,0.286,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,10.0,gdir_P_p45_negative,,9.701,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,10.0,gdir_P_p45_negative,,10.66,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,30.0,gdir_P_p45_negative,,12.02,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,30.0,gdir_P_p45_negative,,0.578,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,30.0,gdir_P_p45_negative,,12.111,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,30.0,gdir_P_p45_negative,,7.084,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,100.0,gdir_P_p45_negative,,4.562,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,100.0,gdir_P_p45_negative,,1.315,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,100.0,gdir_P_p45_negative,,12.743,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,100.0,gdir_P_p45_negative,,-1.003,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,300.0,gdir_P_p45_negative,,1.624,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,300.0,gdir_P_p45_negative,,0.121,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,300.0,gdir_P_p45_negative,,13.021,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,300.0,gdir_P_p45_negative,,-3.428,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,10.0,gdir_P_p45_positive,,3.684,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,10.0,gdir_P_p45_positive,,0.44,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,10.0,gdir_P_p45_positive,,9.547,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,10.0,gdir_P_p45_positive,,11.048,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,30.0,gdir_P_p45_positive,,13.484,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,30.0,gdir_P_p45_positive,,0.236,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,30.0,gdir_P_p45_positive,,11.769,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,30.0,gdir_P_p45_positive,,8.483,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,100.0,gdir_P_p45_positive,,9.744,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,100.0,gdir_P_p45_positive,,1.194,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,100.0,gdir_P_p45_positive,,12.626,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,100.0,gdir_P_p45_positive,,3.918,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,300.0,gdir_P_p45_positive,,4.698,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,300.0,gdir_P_p45_positive,,0.254,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,300.0,gdir_P_p45_positive,,12.645,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,300.0,gdir_P_p45_positive,,-0.491,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,10.0,gdir_P_p63_negative,,2.023,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,10.0,gdir_P_p63_negative,,0.054,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,10.0,gdir_P_p63_negative,,3.238,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,10.0,gdir_P_p63_negative,,3.727,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,30.0,gdir_P_p63_negative,,1.256,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,30.0,gdir_P_p63_negative,,1.644,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,30.0,gdir_P_p63_negative,,6.354,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,30.0,gdir_P_p63_negative,,-0.578,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,100.0,gdir_P_p63_negative,,-8.54,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,100.0,gdir_P_p63_negative,,4.099,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,100.0,gdir_P_p63_negative,,8.705,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,100.0,gdir_P_p63_negative,,-1.801,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,300.0,gdir_P_p63_negative,,-15.585,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,300.0,gdir_P_p63_negative,,3.114,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,300.0,gdir_P_p63_negative,,8.956,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,300.0,gdir_P_p63_negative,,-7.636,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,10.0,gdir_P_p63_positive,,1.885,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,10.0,gdir_P_p63_positive,,0.297,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,10.0,gdir_P_p63_positive,,2.887,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,10.0,gdir_P_p63_positive,,3.587,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,30.0,gdir_P_p63_positive,,-0.189,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,30.0,gdir_P_p63_positive,,1.067,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,30.0,gdir_P_p63_positive,,5.777,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,30.0,gdir_P_p63_positive,,-1.997,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,100.0,gdir_P_p63_positive,,-13.944,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,100.0,gdir_P_p63_positive,,3.512,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,100.0,gdir_P_p63_positive,,8.116,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,100.0,gdir_P_p63_positive,,-7.739,per cent
+"layered-medium model, drag, oblique",P,pore-throat,,300.0,gdir_P_p63_positive,,-17.865,per cent
+"layered-medium model, deflection, oblique",P,pore-throat,,300.0,gdir_P_p63_positive,,3.318,degrees
+"Darcy law of layered media, deflection, oblique",P,pore-throat,,300.0,gdir_P_p63_positive,,9.154,degrees
+"layers of Ergun, drag, oblique",P,pore-throat,,300.0,gdir_P_p63_positive,,-10.063,per cent
+"layered-medium model, drag, oblique",S,tortuous,,10.0,gdir_S_p27_negative,,0.673,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,10.0,gdir_S_p27_negative,,0.04,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,10.0,gdir_S_p27_negative,,2.601,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,10.0,gdir_S_p27_negative,,7.521,per cent
+"layered-medium model, drag, oblique",S,tortuous,,30.0,gdir_S_p27_negative,,-0.43,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,30.0,gdir_S_p27_negative,,0.359,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,30.0,gdir_S_p27_negative,,5.412,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,30.0,gdir_S_p27_negative,,8.501,per cent
+"layered-medium model, drag, oblique",S,tortuous,,100.0,gdir_S_p27_negative,,-0.422,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,100.0,gdir_S_p27_negative,,0.574,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,100.0,gdir_S_p27_negative,,7.326,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,100.0,gdir_S_p27_negative,,6.103,per cent
+"layered-medium model, drag, oblique",S,tortuous,,300.0,gdir_S_p27_negative,,-4.973,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,300.0,gdir_S_p27_negative,,2.073,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,300.0,gdir_S_p27_negative,,7.957,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,300.0,gdir_S_p27_negative,,4.253,per cent
+"layered-medium model, drag, oblique",S,tortuous,,10.0,gdir_S_p27_positive,,0.705,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,10.0,gdir_S_p27_positive,,0.056,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,10.0,gdir_S_p27_positive,,2.586,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,10.0,gdir_S_p27_positive,,7.554,per cent
+"layered-medium model, drag, oblique",S,tortuous,,30.0,gdir_S_p27_positive,,-0.232,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,30.0,gdir_S_p27_positive,,0.304,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,30.0,gdir_S_p27_positive,,5.356,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,30.0,gdir_S_p27_positive,,8.717,per cent
+"layered-medium model, drag, oblique",S,tortuous,,100.0,gdir_S_p27_positive,,0.485,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,100.0,gdir_S_p27_positive,,0.392,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,100.0,gdir_S_p27_positive,,7.144,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,100.0,gdir_S_p27_positive,,7.069,per cent
+"layered-medium model, drag, oblique",S,tortuous,,300.0,gdir_S_p27_positive,,-3.003,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,300.0,gdir_S_p27_positive,,1.73,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,300.0,gdir_S_p27_positive,,7.612,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,300.0,gdir_S_p27_positive,,6.42,per cent
+"layered-medium model, drag, oblique",S,tortuous,,10.0,gdir_S_p45_negative,,0.59,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,10.0,gdir_S_p45_negative,,0.036,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,10.0,gdir_S_p45_negative,,1.263,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,10.0,gdir_S_p45_negative,,6.849,per cent
+"layered-medium model, drag, oblique",S,tortuous,,30.0,gdir_S_p45_negative,,-1.104,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,30.0,gdir_S_p45_negative,,0.312,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,30.0,gdir_S_p45_negative,,3.857,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,30.0,gdir_S_p45_negative,,8.419,per cent
+"layered-medium model, drag, oblique",S,tortuous,,100.0,gdir_S_p45_negative,,-1.677,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,100.0,gdir_S_p45_negative,,0.405,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,100.0,gdir_S_p45_negative,,6.473,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,100.0,gdir_S_p45_negative,,8.737,per cent
+"layered-medium model, drag, oblique",S,tortuous,,300.0,gdir_S_p45_negative,,-5.657,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,300.0,gdir_S_p45_negative,,1.186,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,300.0,gdir_S_p45_negative,,7.543,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,300.0,gdir_S_p45_negative,,9.485,per cent
+"layered-medium model, drag, oblique",S,tortuous,,10.0,gdir_S_p45_positive,,0.645,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,10.0,gdir_S_p45_positive,,0.032,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,10.0,gdir_S_p45_positive,,1.26,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,10.0,gdir_S_p45_positive,,6.908,per cent
+"layered-medium model, drag, oblique",S,tortuous,,30.0,gdir_S_p45_positive,,-1.222,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,30.0,gdir_S_p45_positive,,0.348,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,30.0,gdir_S_p45_positive,,3.893,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,30.0,gdir_S_p45_positive,,8.29,per cent
+"layered-medium model, drag, oblique",S,tortuous,,100.0,gdir_S_p45_positive,,-0.888,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,100.0,gdir_S_p45_positive,,0.261,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,100.0,gdir_S_p45_positive,,6.328,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,100.0,gdir_S_p45_positive,,9.61,per cent
+"layered-medium model, drag, oblique",S,tortuous,,300.0,gdir_S_p45_positive,,-4.922,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,300.0,gdir_S_p45_positive,,0.796,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,300.0,gdir_S_p45_positive,,7.146,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,300.0,gdir_S_p45_positive,,10.267,per cent
+"layered-medium model, drag, oblique",S,tortuous,,10.0,gdir_S_p63_negative,,0.776,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,10.0,gdir_S_p63_negative,,0.048,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,10.0,gdir_S_p63_negative,,1.027,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,10.0,gdir_S_p63_negative,,8.367,per cent
+"layered-medium model, drag, oblique",S,tortuous,,30.0,gdir_S_p63_negative,,-0.12,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,30.0,gdir_S_p63_negative,,0.18,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,30.0,gdir_S_p63_negative,,2.563,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,30.0,gdir_S_p63_negative,,11.684,per cent
+"layered-medium model, drag, oblique",S,tortuous,,100.0,gdir_S_p63_negative,,2.104,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,100.0,gdir_S_p63_negative,,0.031,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,100.0,gdir_S_p63_negative,,4.615,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,100.0,gdir_S_p63_negative,,17.218,per cent
+"layered-medium model, drag, oblique",S,tortuous,,300.0,gdir_S_p63_negative,,2.767,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,300.0,gdir_S_p63_negative,,0.285,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,300.0,gdir_S_p63_negative,,5.788,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,300.0,gdir_S_p63_negative,,24.191,per cent
+"layered-medium model, drag, oblique",S,tortuous,,10.0,gdir_S_p63_positive,,0.753,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,10.0,gdir_S_p63_positive,,0.049,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,10.0,gdir_S_p63_positive,,1.029,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,10.0,gdir_S_p63_positive,,8.343,per cent
+"layered-medium model, drag, oblique",S,tortuous,,30.0,gdir_S_p63_positive,,-0.147,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,30.0,gdir_S_p63_positive,,0.189,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,30.0,gdir_S_p63_positive,,2.572,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,30.0,gdir_S_p63_positive,,11.654,per cent
+"layered-medium model, drag, oblique",S,tortuous,,100.0,gdir_S_p63_positive,,2.364,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,100.0,gdir_S_p63_positive,,0.048,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,100.0,gdir_S_p63_positive,,4.599,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,100.0,gdir_S_p63_positive,,17.516,per cent
+"layered-medium model, drag, oblique",S,tortuous,,300.0,gdir_S_p63_positive,,3.284,per cent
+"layered-medium model, deflection, oblique",S,tortuous,,300.0,gdir_S_p63_positive,,0.118,degrees
+"Darcy law of layered media, deflection, oblique",S,tortuous,,300.0,gdir_S_p63_positive,,5.385,degrees
+"layers of Ergun, drag, oblique",S,tortuous,,300.0,gdir_S_p63_positive,,24.814,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,10.0,gdir_V_p27_negative,,-1.339,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,10.0,gdir_V_p27_negative,,0.272,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,10.0,gdir_V_p27_negative,,2.835,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,10.0,gdir_V_p27_negative,,4.158,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,30.0,gdir_V_p27_negative,,-5.802,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,30.0,gdir_V_p27_negative,,0.071,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,30.0,gdir_V_p27_negative,,2.847,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,30.0,gdir_V_p27_negative,,-9.129,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,100.0,gdir_V_p27_negative,,-18.619,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,100.0,gdir_V_p27_negative,,0.078,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,100.0,gdir_V_p27_negative,,3.423,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,100.0,gdir_V_p27_negative,,-29.987,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,300.0,gdir_V_p27_negative,,-15.404,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,300.0,gdir_V_p27_negative,,0.548,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,300.0,gdir_V_p27_negative,,3.317,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,300.0,gdir_V_p27_negative,,-40.437,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,10.0,gdir_V_p27_positive,,-1.071,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,10.0,gdir_V_p27_positive,,0.489,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,10.0,gdir_V_p27_positive,,2.619,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,10.0,gdir_V_p27_positive,,4.441,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,30.0,gdir_V_p27_positive,,-4.659,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,30.0,gdir_V_p27_positive,,0.67,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,30.0,gdir_V_p27_positive,,2.248,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,30.0,gdir_V_p27_positive,,-8.026,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,100.0,gdir_V_p27_positive,,-15.233,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,100.0,gdir_V_p27_positive,,1.454,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,100.0,gdir_V_p27_positive,,1.89,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,100.0,gdir_V_p27_positive,,-27.063,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,300.0,gdir_V_p27_positive,,-12.705,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,300.0,gdir_V_p27_positive,,0.441,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,300.0,gdir_V_p27_positive,,2.336,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,300.0,gdir_V_p27_positive,,-38.495,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,10.0,gdir_V_p45_negative,,-1.474,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,10.0,gdir_V_p45_negative,,0.226,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,10.0,gdir_V_p45_negative,,4.373,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,10.0,gdir_V_p45_negative,,6.792,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,30.0,gdir_V_p45_negative,,-8.248,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,30.0,gdir_V_p45_negative,,0.067,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,30.0,gdir_V_p45_negative,,5.887,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,30.0,gdir_V_p45_negative,,-4.686,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,100.0,gdir_V_p45_negative,,-18.521,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,100.0,gdir_V_p45_negative,,0.253,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,100.0,gdir_V_p45_negative,,7.073,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,100.0,gdir_V_p45_negative,,-21.991,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,300.0,gdir_V_p45_negative,,-17.881,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,300.0,gdir_V_p45_negative,,0.167,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,300.0,gdir_V_p45_negative,,8.005,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,300.0,gdir_V_p45_negative,,-32.847,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,10.0,gdir_V_p45_positive,,-0.902,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,10.0,gdir_V_p45_positive,,0.666,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,10.0,gdir_V_p45_positive,,3.933,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,10.0,gdir_V_p45_positive,,7.412,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,30.0,gdir_V_p45_positive,,-6.289,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,30.0,gdir_V_p45_positive,,0.932,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,30.0,gdir_V_p45_positive,,5.023,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,30.0,gdir_V_p45_positive,,-2.651,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,100.0,gdir_V_p45_positive,,-13.664,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,100.0,gdir_V_p45_positive,,1.296,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,100.0,gdir_V_p45_positive,,6.031,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,100.0,gdir_V_p45_positive,,-17.343,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,300.0,gdir_V_p45_positive,,-14.025,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,300.0,gdir_V_p45_positive,,0.928,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,300.0,gdir_V_p45_positive,,7.303,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,300.0,gdir_V_p45_positive,,-29.249,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,10.0,gdir_V_p63_negative,,-1.605,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,10.0,gdir_V_p63_negative,,0.256,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,10.0,gdir_V_p63_negative,,1.886,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,10.0,gdir_V_p63_negative,,1.167,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,30.0,gdir_V_p63_negative,,-8.089,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,30.0,gdir_V_p63_negative,,0.173,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,30.0,gdir_V_p63_negative,,3.377,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,30.0,gdir_V_p63_negative,,-8.341,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,100.0,gdir_V_p63_negative,,-15.725,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,100.0,gdir_V_p63_negative,,0.12,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,100.0,gdir_V_p63_negative,,4.849,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,100.0,gdir_V_p63_negative,,-21.656,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,300.0,gdir_V_p63_negative,,-16.262,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,300.0,gdir_V_p63_negative,,0.747,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,300.0,gdir_V_p63_negative,,5.467,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,300.0,gdir_V_p63_negative,,-31.422,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,10.0,gdir_V_p63_positive,,-1.574,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,10.0,gdir_V_p63_positive,,0.308,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,10.0,gdir_V_p63_positive,,1.833,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,10.0,gdir_V_p63_positive,,1.199,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,30.0,gdir_V_p63_positive,,-8.284,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,30.0,gdir_V_p63_positive,,0.277,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,30.0,gdir_V_p63_positive,,3.273,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,30.0,gdir_V_p63_positive,,-8.534,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,100.0,gdir_V_p63_positive,,-17.237,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,100.0,gdir_V_p63_positive,,0.556,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,100.0,gdir_V_p63_positive,,4.41,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,100.0,gdir_V_p63_positive,,-23.05,per cent
+"layered-medium model, drag, oblique",V,pore-throat,,300.0,gdir_V_p63_positive,,-17.468,per cent
+"layered-medium model, deflection, oblique",V,pore-throat,,300.0,gdir_V_p63_positive,,0.822,degrees
+"Darcy law of layered media, deflection, oblique",V,pore-throat,,300.0,gdir_V_p63_positive,,5.391,degrees
+"layers of Ergun, drag, oblique",V,pore-throat,,300.0,gdir_V_p63_positive,,-32.408,per cent
